@@ -1,6 +1,6 @@
 {
   "dia": "2026-11-29",
-  "atualizado": 1795971897,
+  "atualizado": 1795982695,
   "destaques": [
     {
       "productNameClean": "Cama Pet Suspensa Grande Antiumidade, Aço Estável, Anti-Mordida, Respirável, Lavável...",
@@ -34,6 +34,17 @@
       "price": 149.9,
       "nicho": "Cozinha",
       "timestamp": 1795971897
+    },
+    {
+      "productNameClean": "Passadeira a Vapor Vertical onistek 10 Modos de Vapor...",
+      "priceDiscountRate": 76,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l5-mn4gsly4og7561",
+      "offerLink": "https://s.shopee.com.br/9AQa7kcATB",
+      "ratingStar": 4.9,
+      "sales": 317,
+      "price": 289.69,
+      "nicho": "Casa",
+      "timestamp": 1795982695
     }
   ]
 }
