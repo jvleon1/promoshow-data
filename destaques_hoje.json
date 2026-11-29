@@ -1,6 +1,6 @@
 {
   "dia": "2026-11-29",
-  "atualizado": 1795950279,
+  "atualizado": 1795968310,
   "destaques": [
     {
       "productNameClean": "Cama Pet Suspensa Grande Antiumidade, Aço Estável, Anti-Mordida, Respirável, Lavável...",
@@ -12,6 +12,17 @@
       "price": 69.79,
       "nicho": "Pets",
       "timestamp": 1795950279
+    },
+    {
+      "productNameClean": "Escada Telescópica Luatek 3,8m ou 5m Alumínio Retrátil Compacta...",
+      "priceDiscountRate": 72,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l9-mttomnzrynsw6d",
+      "offerLink": "https://s.shopee.com.br/AKcX4HpeDJ",
+      "ratingStar": 4.9,
+      "sales": 122,
+      "price": 499.98,
+      "nicho": "Ferramentas",
+      "timestamp": 1795968310
     }
   ]
 }
