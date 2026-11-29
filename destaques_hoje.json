@@ -1,6 +1,6 @@
 {
   "dia": "2026-11-28",
-  "atualizado": 1795903478,
+  "atualizado": 1795917881,
   "destaques": [
     {
       "productNameClean": "Cercadinho Pet Multiuso – para Cães, Gatos, Coelhos e Filhotes...",
@@ -56,6 +56,17 @@
       "price": 40.86,
       "nicho": "Beleza_e_Estilo",
       "timestamp": 1795903478
+    },
+    {
+      "productNameClean": "Skate elétrico infantil bateria de grande capacidade LED Bluetooth...",
+      "priceDiscountRate": 63,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rdwk-lzqugtpgif9364",
+      "offerLink": "https://s.shopee.com.br/1gKXzO2cl3",
+      "ratingStar": 4.9,
+      "sales": 106,
+      "price": 446.99,
+      "nicho": "Tech_e_Gadgets",
+      "timestamp": 1795917881
     }
   ]
 }
