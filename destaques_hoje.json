@@ -1,6 +1,6 @@
 {
   "dia": "2026-11-29",
-  "atualizado": 1795982695,
+  "atualizado": 1795989880,
   "destaques": [
     {
       "productNameClean": "Cama Pet Suspensa Grande Antiumidade, Aço Estável, Anti-Mordida, Respirável, Lavável...",
@@ -45,6 +45,17 @@
       "price": 289.69,
       "nicho": "Casa",
       "timestamp": 1795982695
+    },
+    {
+      "productNameClean": "Kit C/3 e C/2 Regata Premium Masculina Modelo Americano Canelada...",
+      "priceDiscountRate": 84,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjfk58ht1lhda4",
+      "offerLink": "https://s.shopee.com.br/4qHb7g05h9",
+      "ratingStar": 4.7,
+      "sales": 292,
+      "price": 32.9,
+      "nicho": "Beleza_e_Estilo",
+      "timestamp": 1795989880
     }
   ]
 }
