@@ -1,6 +1,6 @@
 {
   "dia": "2026-11-30",
-  "atualizado": 1796036682,
+  "atualizado": 1796054711,
   "destaques": [
     {
       "productNameClean": "Gaiola Grande Móvel de Dois ou Três Andares com Teto...",
@@ -12,6 +12,17 @@
       "price": 299,
       "nicho": "Pets",
       "timestamp": 1796036682
+    },
+    {
+      "productNameClean": "ROMANTIC CROWN Mochila Térmica Impermeável 28L/23L Isola 16h Cooler Portátil,Resistente...",
+      "priceDiscountRate": 90,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ly-mswgis24z2mf1c",
+      "offerLink": "https://s.shopee.com.br/20xPDuuUrg",
+      "ratingStar": 5,
+      "sales": 419,
+      "price": 69.99,
+      "nicho": "Ferramentas",
+      "timestamp": 1796054711
     }
   ]
 }
