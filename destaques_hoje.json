@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-01",
-  "atualizado": 1796133979,
+  "atualizado": 1796144719,
   "destaques": [
     {
       "productNameClean": "Portão Retrátil para Pets Cães Pequenos e Filhotes Grade...",
@@ -23,6 +23,17 @@
       "price": 469.99,
       "nicho": "Ferramentas",
       "timestamp": 1796133979
+    },
+    {
+      "productNameClean": "Air Fryer Premium Painel Touch Fritadeira Sem Óleo 3,5l 900w...",
+      "priceDiscountRate": 60,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820li-mooackkrp8ue39",
+      "offerLink": "https://s.shopee.com.br/7VIPDsKsQl",
+      "ratingStar": 4.8,
+      "sales": 570,
+      "price": 189.99,
+      "nicho": "Cozinha",
+      "timestamp": 1796144719
     }
   ]
 }
