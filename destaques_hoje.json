@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-01",
-  "atualizado": 1796144719,
+  "atualizado": 1796155512,
   "destaques": [
     {
       "productNameClean": "Portão Retrátil para Pets Cães Pequenos e Filhotes Grade...",
@@ -34,6 +34,17 @@
       "price": 189.99,
       "nicho": "Cozinha",
       "timestamp": 1796144719
+    },
+    {
+      "productNameClean": "Cômoda 8 Gavetas com Pés Georgia Moval 147cm",
+      "priceDiscountRate": 38,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lu-msjxqjovlouea4",
+      "offerLink": "https://s.shopee.com.br/7fbpcL1iSD",
+      "ratingStar": 4.8,
+      "sales": 590,
+      "price": 599.9,
+      "nicho": "Casa",
+      "timestamp": 1796155512
     }
   ]
 }
