@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-01",
-  "atualizado": 1796155512,
+  "atualizado": 1796162686,
   "destaques": [
     {
       "productNameClean": "Portão Retrátil para Pets Cães Pequenos e Filhotes Grade...",
@@ -45,6 +45,17 @@
       "price": 599.9,
       "nicho": "Casa",
       "timestamp": 1796155512
+    },
+    {
+      "productNameClean": "Folha De Máscara Medicube 1ea (10 Tipos)",
+      "priceDiscountRate": 77,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134207-82628-mkixh9h7b4sja3",
+      "offerLink": "https://s.shopee.com.br/7AfZ57yhqf",
+      "ratingStar": 5,
+      "sales": 2021,
+      "price": 23,
+      "nicho": "Beleza_e_Estilo",
+      "timestamp": 1796162686
     }
   ]
 }
