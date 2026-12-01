@@ -1,6 +1,6 @@
 {
   "dia": "2026-11-30",
-  "atualizado": 1796076289,
+  "atualizado": 1796090682,
   "destaques": [
     {
       "productNameClean": "Gaiola Grande Móvel de Dois ou Três Andares com Teto...",
@@ -56,6 +56,17 @@
       "price": 22.99,
       "nicho": "Beleza_e_Estilo",
       "timestamp": 1796076289
+    },
+    {
+      "productNameClean": "Tablet Xiaomi Redmi Pad 2 WIFI 256GB 128GB Versão Global...",
+      "priceDiscountRate": 40,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81zu6-mksnbdpyuz9cf4",
+      "offerLink": "https://s.shopee.com.br/9AQcDkXfrT",
+      "ratingStar": 4.9,
+      "sales": 142,
+      "price": 1447,
+      "nicho": "Tech_e_Gadgets",
+      "timestamp": 1796090682
     }
   ]
 }
