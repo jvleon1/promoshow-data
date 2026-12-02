@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-02",
-  "atualizado": 1796220372,
+  "atualizado": 1796231123,
   "destaques": [
     {
       "productNameClean": "Máquina de Tosa para Pets Silenciosa – Recarregável USB...",
@@ -23,6 +23,17 @@
       "price": 639,
       "nicho": "Ferramentas",
       "timestamp": 1796220372
+    },
+    {
+      "productNameClean": "Gaabor 127V Fritadeira Air Fryer 2,8L 360° Ar Quente Timer...",
+      "priceDiscountRate": 72,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lx-mucwwzzkkttv4f",
+      "offerLink": "https://s.shopee.com.br/6VPtaSTO0Q",
+      "ratingStar": 4.9,
+      "sales": 453,
+      "price": 198.55,
+      "nicho": "Cozinha",
+      "timestamp": 1796231123
     }
   ]
 }
