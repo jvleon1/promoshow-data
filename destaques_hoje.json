@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-02",
-  "atualizado": 1796209486,
+  "atualizado": 1796220372,
   "destaques": [
     {
       "productNameClean": "Máquina de Tosa para Pets Silenciosa – Recarregável USB...",
@@ -12,6 +12,17 @@
       "price": 49.9,
       "nicho": "Pets",
       "timestamp": 1796209486
+    },
+    {
+      "productNameClean": "5 em 1 Máquina Solda Inversora Sem Gás...",
+      "priceDiscountRate": 70,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjgu7k614z5u8c",
+      "offerLink": "https://s.shopee.com.br/3LSrbex7XI",
+      "ratingStar": 4.9,
+      "sales": 715,
+      "price": 639,
+      "nicho": "Ferramentas",
+      "timestamp": 1796220372
     }
   ]
 }
