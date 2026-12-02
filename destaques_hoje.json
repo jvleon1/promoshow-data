@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-01",
-  "atualizado": 1796162686,
+  "atualizado": 1796177084,
   "destaques": [
     {
       "productNameClean": "Portão Retrátil para Pets Cães Pequenos e Filhotes Grade...",
@@ -56,6 +56,17 @@
       "price": 23,
       "nicho": "Beleza_e_Estilo",
       "timestamp": 1796162686
+    },
+    {
+      "productNameClean": "Celular Smartphone Xiaomi Poco C71 128GB / 64GB Dual Sim...",
+      "priceDiscountRate": 53,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m0-mmqs1m8ud79de8",
+      "offerLink": "https://s.shopee.com.br/3B9QbHxcT6",
+      "ratingStar": 4.9,
+      "sales": 247,
+      "price": 919.9,
+      "nicho": "Tech_e_Gadgets",
+      "timestamp": 1796177084
     }
   ]
 }
