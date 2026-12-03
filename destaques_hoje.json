@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-03",
-  "atualizado": 1796306771,
+  "atualizado": 1796317522,
   "destaques": [
     {
       "productNameClean": "Casa Casinha Plastica De Cachorro Cães N6 Desmontável",
@@ -23,6 +23,17 @@
       "price": 199,
       "nicho": "Ferramentas",
       "timestamp": 1796306771
+    },
+    {
+      "productNameClean": "Gaabor 220V Air Fryer 2,8L Cozimento Uniforme Ar Timer 200°C...",
+      "priceDiscountRate": 70,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lz-mucy2lqpdssi60",
+      "offerLink": "https://s.shopee.com.br/BVrfyav7i",
+      "ratingStar": 4.9,
+      "sales": 282,
+      "price": 209,
+      "nicho": "Cozinha",
+      "timestamp": 1796317522
     }
   ]
 }
