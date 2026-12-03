@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-03",
-  "atualizado": 1796295890,
+  "atualizado": 1796306771,
   "destaques": [
     {
       "productNameClean": "Casa Casinha Plastica De Cachorro Cães N6 Desmontável",
@@ -12,6 +12,17 @@
       "price": 94.1,
       "nicho": "Pets",
       "timestamp": 1796295890
+    },
+    {
+      "productNameClean": "Máquina de Solda Inversora MMA 250A Portátil 2,5kg Escolha 110V...",
+      "priceDiscountRate": 70,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m9-ms52tt4sw006a1",
+      "offerLink": "https://s.shopee.com.br/9pgMwUhTfg",
+      "ratingStar": 4.9,
+      "sales": 574,
+      "price": 199,
+      "nicho": "Ferramentas",
+      "timestamp": 1796306771
     }
   ]
 }
