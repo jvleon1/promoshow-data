@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-03",
-  "atualizado": 1796328313,
+  "atualizado": 1796335487,
   "destaques": [
     {
       "productNameClean": "Casa Casinha Plastica De Cachorro Cães N6 Desmontável",
@@ -45,6 +45,17 @@
       "price": 59.9,
       "nicho": "Casa",
       "timestamp": 1796328313
+    },
+    {
+      "productNameClean": "Maquina de Barbear e Cortar Cabelo Barba Profissional Kemei Km-032",
+      "priceDiscountRate": 84,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-824jh-mepuklx99ptsd6",
+      "offerLink": "https://s.shopee.com.br/3VmJwe3idM",
+      "ratingStar": 4.9,
+      "sales": 3441,
+      "price": 40.86,
+      "nicho": "Beleza_e_Estilo",
+      "timestamp": 1796335487
     }
   ]
 }
