@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-04",
-  "atualizado": 1796393176,
+  "atualizado": 1796403917,
   "destaques": [
     {
       "productNameClean": "Kit 10 Unidades Bebedouros Automáticos Para Aves Galinhas Codornas",
@@ -23,6 +23,17 @@
       "price": 469.33,
       "nicho": "Ferramentas",
       "timestamp": 1796393176
+    },
+    {
+      "productNameClean": "Gaabor Fritadeira Air Fryer 2,8L 360° Ar Quente Timer 60...",
+      "priceDiscountRate": 70,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lh-mlfuty8ay13bfe",
+      "offerLink": "https://s.shopee.com.br/30q4aZUI90",
+      "ratingStar": 4.9,
+      "sales": 218,
+      "price": 209,
+      "nicho": "Cozinha",
+      "timestamp": 1796403917
     }
   ]
 }
