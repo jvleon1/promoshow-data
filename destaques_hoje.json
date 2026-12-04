@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-04",
-  "atualizado": 1796382287,
+  "atualizado": 1796393176,
   "destaques": [
     {
       "productNameClean": "Kit 10 Unidades Bebedouros Automáticos Para Aves Galinhas Codornas",
@@ -12,6 +12,17 @@
       "price": 21.1,
       "nicho": "Pets",
       "timestamp": 1796382287
+    },
+    {
+      "productNameClean": "Roçadeira Aparador A gasolina 65cc Completa Com Ferramentas Roçadeira Profissional",
+      "priceDiscountRate": 53,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820md-msmzns918lj8c5",
+      "offerLink": "https://s.shopee.com.br/5VXPJIihDO",
+      "ratingStar": 4.8,
+      "sales": 348,
+      "price": 469.33,
+      "nicho": "Ferramentas",
+      "timestamp": 1796393176
     }
   ]
 }
