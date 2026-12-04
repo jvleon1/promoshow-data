@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-04",
-  "atualizado": 1796414716,
+  "atualizado": 1796421898,
   "destaques": [
     {
       "productNameClean": "Kit 10 Unidades Bebedouros Automáticos Para Aves Galinhas Codornas",
@@ -45,6 +45,17 @@
       "price": 339,
       "nicho": "Casa",
       "timestamp": 1796414716
+    },
+    {
+      "productNameClean": "Depilador elétrico feminino 4 em 1, barbeador para remoção...",
+      "priceDiscountRate": 71,
+      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mtn8a67aisqybd",
+      "offerLink": "https://s.shopee.com.br/9V3YbcZLT7",
+      "ratingStar": 4.8,
+      "sales": 4413,
+      "price": 55.99,
+      "nicho": "Beleza_e_Estilo",
+      "timestamp": 1796421898
     }
   ]
 }
