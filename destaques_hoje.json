@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-05",
-  "atualizado": 1796501104,
+  "atualizado": 1796508286,
   "destaques": [
     {
       "productNameClean": "Casinha Pet Unishop Modelo N 4 para Cães com Proteção...",
@@ -45,6 +45,17 @@
       "price": 168.29,
       "nicho": "Casa",
       "timestamp": 1796501104
+    },
+    {
+      "productNameClean": "Kit de Halteres Treino 20 Kg Bonafit 3 em 1...",
+      "priceDiscountRate": 71,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbs7vymq0ztl64",
+      "offerLink": "https://s.shopee.com.br/LpLJWAYUa",
+      "ratingStar": 4.9,
+      "sales": 949,
+      "price": 199.99,
+      "nicho": "Beleza_e_Estilo",
+      "timestamp": 1796508286
     }
   ]
 }
