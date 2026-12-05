@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-05",
-  "atualizado": 1796479573,
+  "atualizado": 1796490326,
   "destaques": [
     {
       "productNameClean": "Casinha Pet Unishop Modelo N 4 para Cães com Proteção...",
@@ -23,6 +23,17 @@
       "price": 339.96,
       "nicho": "Ferramentas",
       "timestamp": 1796479573
+    },
+    {
+      "productNameClean": "Descascador Elétrico Automático 110-220V 2 em 1 Bivolt Portátil...",
+      "priceDiscountRate": 80,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lh-msni5d75sjra87",
+      "offerLink": "https://s.shopee.com.br/AUw79vEjNu",
+      "ratingStar": 4.7,
+      "sales": 1171,
+      "price": 59.99,
+      "nicho": "Cozinha",
+      "timestamp": 1796490326
     }
   ]
 }
