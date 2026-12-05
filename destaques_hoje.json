@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-05",
-  "atualizado": 1796468686,
+  "atualizado": 1796479573,
   "destaques": [
     {
       "productNameClean": "Casinha Pet Unishop Modelo N 4 para Cães com Proteção...",
@@ -12,6 +12,17 @@
       "price": 41.9,
       "nicho": "Pets",
       "timestamp": 1796468686
+    },
+    {
+      "productNameClean": "Escada telescópica em aço inoxidável 2,6 m-5,1 m para uso...",
+      "priceDiscountRate": 60,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8260y-mmcxvs2f6pz831",
+      "offerLink": "https://s.shopee.com.br/2LaPDjJ3XU",
+      "ratingStar": 4.9,
+      "sales": 373,
+      "price": 339.96,
+      "nicho": "Ferramentas",
+      "timestamp": 1796479573
     }
   ]
 }
