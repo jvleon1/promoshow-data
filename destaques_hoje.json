@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-04",
-  "atualizado": 1796421898,
+  "atualizado": 1796436283,
   "destaques": [
     {
       "productNameClean": "Kit 10 Unidades Bebedouros Automáticos Para Aves Galinhas Codornas",
@@ -56,6 +56,17 @@
       "price": 55.99,
       "nicho": "Beleza_e_Estilo",
       "timestamp": 1796421898
+    },
+    {
+      "productNameClean": "Celular Xiaomi Poco X8 Pro 512GB / 256GB 5G NFC...",
+      "priceDiscountRate": 43,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820me-moo1vcisbrib78",
+      "offerLink": "https://s.shopee.com.br/1W1HOUFRtX",
+      "ratingStar": 4.9,
+      "sales": 309,
+      "price": 2999,
+      "nicho": "Tech_e_Gadgets",
+      "timestamp": 1796436283
     }
   ]
 }
