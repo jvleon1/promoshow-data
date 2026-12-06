@@ -1,72 +1,17 @@
 {
-  "dia": "2026-12-05",
-  "atualizado": 1796522693,
+  "dia": "2026-12-06",
+  "atualizado": 1796555079,
   "destaques": [
     {
-      "productNameClean": "Casinha Pet Unishop Modelo N 4 para Cães com Proteção...",
-      "priceDiscountRate": 65,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7renl-m91k534h7iqq20",
-      "offerLink": "https://s.shopee.com.br/2LaP2BrVmO",
-      "ratingStar": 4.8,
-      "sales": 287,
-      "price": 41.9,
+      "productNameClean": "Cama Pet Suspensa Grande Antiumidade, Aço Estável, Anti-Mordida, Respirável, Lavável...",
+      "priceDiscountRate": 73,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8257y-mr0duo4q8jrg62",
+      "offerLink": "https://s.shopee.com.br/gSCfFkNUl",
+      "ratingStar": 4.9,
+      "sales": 788,
+      "price": 69.79,
       "nicho": "Pets",
-      "timestamp": 1796468686
-    },
-    {
-      "productNameClean": "Escada telescópica em aço inoxidável 2,6 m-5,1 m para uso...",
-      "priceDiscountRate": 60,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8260y-mmcxvs2f6pz831",
-      "offerLink": "https://s.shopee.com.br/2LaPDjJ3XU",
-      "ratingStar": 4.9,
-      "sales": 373,
-      "price": 339.96,
-      "nicho": "Ferramentas",
-      "timestamp": 1796479573
-    },
-    {
-      "productNameClean": "Descascador Elétrico Automático 110-220V 2 em 1 Bivolt Portátil...",
-      "priceDiscountRate": 80,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lh-msni5d75sjra87",
-      "offerLink": "https://s.shopee.com.br/AUw79vEjNu",
-      "ratingStar": 4.7,
-      "sales": 1171,
-      "price": 59.99,
-      "nicho": "Cozinha",
-      "timestamp": 1796490326
-    },
-    {
-      "productNameClean": "【Abranuv PRO2.0】Travesseiro Cervical Ergonômico Espuma Memory Sono Profundo Sem Insônia...",
-      "priceDiscountRate": 46,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825b0-mq8wa2jym9kx46",
-      "offerLink": "https://s.shopee.com.br/8AYCYLaYv9",
-      "ratingStar": 4.9,
-      "sales": 8323,
-      "price": 168.29,
-      "nicho": "Casa",
-      "timestamp": 1796501104
-    },
-    {
-      "productNameClean": "Kit de Halteres Treino 20 Kg Bonafit 3 em 1...",
-      "priceDiscountRate": 71,
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbs7vymq0ztl64",
-      "offerLink": "https://s.shopee.com.br/LpLJWAYUa",
-      "ratingStar": 4.9,
-      "sales": 949,
-      "price": 199.99,
-      "nicho": "Beleza_e_Estilo",
-      "timestamp": 1796508286
-    },
-    {
-      "productNameClean": "Fone de Ouvido Sem Fio Airpods PRO 3 Com Cancelamento...",
-      "priceDiscountRate": 75,
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rd3v-m70zchxbcirf93",
-      "offerLink": "https://s.shopee.com.br/4LLUNPO68C",
-      "ratingStar": 4.7,
-      "sales": 3968,
-      "price": 42.98,
-      "nicho": "Tech_e_Gadgets",
-      "timestamp": 1796522693
+      "timestamp": 1796555079
     }
   ]
 }
