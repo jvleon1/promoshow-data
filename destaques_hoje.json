@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-06",
-  "atualizado": 1796587501,
+  "atualizado": 1796594680,
   "destaques": [
     {
       "productNameClean": "Cama Pet Suspensa Grande Antiumidade, Aço Estável, Anti-Mordida, Respirável, Lavável...",
@@ -45,6 +45,17 @@
       "price": 30.9,
       "nicho": "Casa",
       "timestamp": 1796587501
+    },
+    {
+      "productNameClean": "Aparador Pelos Masculino IPX7 Impermeável Corpo Inteiro Virilha Axilas Recarregável",
+      "priceDiscountRate": 91,
+      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-msmcqp4bg4xt8e",
+      "offerLink": "https://s.shopee.com.br/40ifKqwexZ",
+      "ratingStar": 4.9,
+      "sales": 3175,
+      "price": 99,
+      "nicho": "Beleza_e_Estilo",
+      "timestamp": 1796594680
     }
   ]
 }
