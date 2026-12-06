@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-06",
-  "atualizado": 1796555079,
+  "atualizado": 1796565967,
   "destaques": [
     {
       "productNameClean": "Cama Pet Suspensa Grande Antiumidade, Aço Estável, Anti-Mordida, Respirável, Lavável...",
@@ -12,6 +12,17 @@
       "price": 69.79,
       "nicho": "Pets",
       "timestamp": 1796555079
+    },
+    {
+      "productNameClean": "Martelete Perfurador Rompedor 1600W SDS Plus – Perfuração e Demolição...",
+      "priceDiscountRate": 59,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lf-musy81vu5xqa0c",
+      "offerLink": "https://s.shopee.com.br/3LSxxZVDCV",
+      "ratingStar": 4.9,
+      "sales": 207,
+      "price": 365.99,
+      "nicho": "Ferramentas",
+      "timestamp": 1796565967
     }
   ]
 }
