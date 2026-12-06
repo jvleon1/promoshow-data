@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-06",
-  "atualizado": 1796565967,
+  "atualizado": 1796576713,
   "destaques": [
     {
       "productNameClean": "Cama Pet Suspensa Grande Antiumidade, Aço Estável, Anti-Mordida, Respirável, Lavável...",
@@ -23,6 +23,17 @@
       "price": 365.99,
       "nicho": "Ferramentas",
       "timestamp": 1796565967
+    },
+    {
+      "productNameClean": "FORNO ELÉTRICO DE EMBUTIR PHILCO PFE47E PRETO COM BORDAS INOX...",
+      "priceDiscountRate": 44,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m7mead6e1hky82",
+      "offerLink": "https://s.shopee.com.br/9pgQHXwbev",
+      "ratingStar": 4.9,
+      "sales": 130,
+      "price": 799.48,
+      "nicho": "Cozinha",
+      "timestamp": 1796576713
     }
   ]
 }
