@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-06",
-  "atualizado": 1796576713,
+  "atualizado": 1796587501,
   "destaques": [
     {
       "productNameClean": "Cama Pet Suspensa Grande Antiumidade, Aço Estável, Anti-Mordida, Respirável, Lavável...",
@@ -34,6 +34,17 @@
       "price": 799.48,
       "nicho": "Cozinha",
       "timestamp": 1796576713
+    },
+    {
+      "productNameClean": "Kit C/2 e KitC/4 Travesseiro Pluma de Ganso Confortavel...",
+      "priceDiscountRate": 66,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgjve1j1ueww5a",
+      "offerLink": "https://s.shopee.com.br/1W1KAW0vvC",
+      "ratingStar": 4.6,
+      "sales": 20866,
+      "price": 30.9,
+      "nicho": "Casa",
+      "timestamp": 1796587501
     }
   ]
 }
