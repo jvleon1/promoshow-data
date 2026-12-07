@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-06",
-  "atualizado": 1796594680,
+  "atualizado": 1796609078,
   "destaques": [
     {
       "productNameClean": "Cama Pet Suspensa Grande Antiumidade, Aço Estável, Anti-Mordida, Respirável, Lavável...",
@@ -56,6 +56,17 @@
       "price": 99,
       "nicho": "Beleza_e_Estilo",
       "timestamp": 1796594680
+    },
+    {
+      "productNameClean": "smartwatch GPS BETTDOW Com Aplicativos AI Integrados , Resistência À...",
+      "priceDiscountRate": 60,
+      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mo6pfixw88aw29",
+      "offerLink": "https://s.shopee.com.br/20xb85z7DY",
+      "ratingStar": 4.9,
+      "sales": 1046,
+      "price": 317.99,
+      "nicho": "Tech_e_Gadgets",
+      "timestamp": 1796609078
     }
   ]
 }
