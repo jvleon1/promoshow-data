@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-07",
-  "atualizado": 1796663128,
+  "atualizado": 1796673901,
   "destaques": [
     {
       "productNameClean": "Filtro Interno para Aquário Newpet 4 em 1 Submerso Coletor...",
@@ -34,6 +34,17 @@
       "price": 2101.6,
       "nicho": "Cozinha",
       "timestamp": 1796663128
+    },
+    {
+      "productNameClean": "Cadeira Eiffel Slim Giratória com Estofado Penteadeira Base Cromada Evolux",
+      "priceDiscountRate": 63,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lz-mwbm0fbqq8lc03",
+      "offerLink": "https://s.shopee.com.br/9zztuGPxnE",
+      "ratingStar": 4.9,
+      "sales": 1356,
+      "price": 223.88,
+      "nicho": "Casa",
+      "timestamp": 1796673901
     }
   ]
 }
