@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-07",
-  "atualizado": 1796641477,
+  "atualizado": 1796652373,
   "destaques": [
     {
       "productNameClean": "Filtro Interno para Aquário Newpet 4 em 1 Submerso Coletor...",
@@ -12,6 +12,17 @@
       "price": 99,
       "nicho": "Pets",
       "timestamp": 1796641477
+    },
+    {
+      "productNameClean": "1800W Serra Marmore Mármore Concreto Profissional-Corta Piso Refrigeração Regulagem+ 4...",
+      "priceDiscountRate": 58,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjja4ibgaxhe05",
+      "offerLink": "https://s.shopee.com.br/8pnw6z4XbN",
+      "ratingStar": 4.9,
+      "sales": 767,
+      "price": 229,
+      "nicho": "Ferramentas",
+      "timestamp": 1796652373
     }
   ]
 }
