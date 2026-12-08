@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-08",
-  "atualizado": 1796760305,
+  "atualizado": 1796767489,
   "destaques": [
     {
       "productNameClean": "Gaiola para Pássaros Calopsita Mansa Viveiro com Poleiros Teto Plástico...",
@@ -45,6 +45,17 @@
       "price": 44,
       "nicho": "Casa",
       "timestamp": 1796760305
+    },
+    {
+      "productNameClean": "Popozuda Clarinha Sérum Clareador Corporal com Niacinamida e Ácido Tranexâmico",
+      "priceDiscountRate": 60,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-mu2i2k24ydc25f",
+      "offerLink": "https://s.shopee.com.br/1gKnjJeaj4",
+      "ratingStar": 4.9,
+      "sales": 7484,
+      "price": 39.9,
+      "nicho": "Beleza_e_Estilo",
+      "timestamp": 1796767489
     }
   ]
 }
