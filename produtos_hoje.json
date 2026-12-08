@@ -1,31 +1,5 @@
 [
   {
-    "productNameClean": "Bebedouro Automático Beba Pet One Galão - 2 Litros",
-    "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztd-mkz7rpo6rgub90",
-    "ratingStar": "4.8",
-    "priceDiscountRate": 40,
-    "price": "22.35",
-    "sales": 900,
-    "offerLink": "https://s.shopee.com.br/8VB5XFKcQi",
-    "nicho": "Pets",
-    "timestamp": 1796637798,
-    "precoAnterior": 0,
-    "precoAnteriorData": ""
-  },
-  {
-    "productNameClean": "Comedouro Gato Cachorro Cães Pet Duplo Madeira 2 Tigelas Alumínio...",
-    "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lg-mvm29ay53403dd",
-    "ratingStar": "4.7",
-    "priceDiscountRate": 57,
-    "price": "39",
-    "sales": 1428,
-    "offerLink": "https://s.shopee.com.br/30q8zLMh5W",
-    "nicho": "Pets",
-    "timestamp": 1796637977,
-    "precoAnterior": 0,
-    "precoAnteriorData": ""
-  },
-  {
     "productNameClean": "Roupa de Inverno com Capuz para Cachorro Pet Quente Soft...",
     "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-mczgakoqoni94e",
     "ratingStar": "4.8",
@@ -2596,6 +2570,32 @@
     "offerLink": "https://s.shopee.com.br/3VmQckPO1W",
     "nicho": "Tech_e_Gadgets",
     "timestamp": 1796694318,
+    "precoAnterior": 0,
+    "precoAnteriorData": ""
+  },
+  {
+    "productNameClean": "Microfone Sem Fio Lapela com Estojo Carregador Tipo C iPhone...",
+    "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-824hy-mpryhpjssphq57",
+    "ratingStar": "5",
+    "priceDiscountRate": 47,
+    "price": "79.9",
+    "sales": 388,
+    "offerLink": "https://s.shopee.com.br/5qALPF2NqK",
+    "nicho": "Tech_e_Gadgets",
+    "timestamp": 1796694498,
+    "precoAnterior": 0,
+    "precoAnteriorData": ""
+  },
+  {
+    "productNameClean": "Capa Para Transporte De Pets Couro Impermeavel",
+    "imageUrl": "https://cf.shopee.com.br/file/br-11134201-23010-me3thdc9irmv39",
+    "ratingStar": 4.6,
+    "priceDiscountRate": 16,
+    "price": 20.99,
+    "sales": 350,
+    "offerLink": "https://s.shopee.com.br/1gKlOU313Z",
+    "nicho": "Pets",
+    "timestamp": 1796637620,
     "precoAnterior": 0,
     "precoAnteriorData": ""
   }
