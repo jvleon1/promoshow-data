@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-07",
-  "atualizado": 1796681084,
+  "atualizado": 1796695476,
   "destaques": [
     {
       "productNameClean": "Filtro Interno para Aquário Newpet 4 em 1 Submerso Coletor...",
@@ -56,6 +56,17 @@
       "price": 41,
       "nicho": "Beleza_e_Estilo",
       "timestamp": 1796681084
+    },
+    {
+      "productNameClean": "Carregador Portátil 5000Mah/10000Mah Indução Sem fio Bateria Carga",
+      "priceDiscountRate": 81,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ln-mlske0kwri132f",
+      "offerLink": "https://s.shopee.com.br/8VB6Z70Pu9",
+      "ratingStar": 4.7,
+      "sales": 12911,
+      "price": 31.97,
+      "nicho": "Tech_e_Gadgets",
+      "timestamp": 1796695476
     }
   ]
 }
