@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-08",
-  "atualizado": 1796749516,
+  "atualizado": 1796760305,
   "destaques": [
     {
       "productNameClean": "Gaiola para Pássaros Calopsita Mansa Viveiro com Poleiros Teto Plástico...",
@@ -34,6 +34,17 @@
       "price": 69.99,
       "nicho": "Cozinha",
       "timestamp": 1796749516
+    },
+    {
+      "productNameClean": "Espelho Flame Com Moldura Em Couro Orgânico Hall Sala Closet...",
+      "priceDiscountRate": 84,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m8-ms35tbxdrqiu49",
+      "offerLink": "https://s.shopee.com.br/5LE60hOLue",
+      "ratingStar": 4.7,
+      "sales": 4792,
+      "price": 44,
+      "nicho": "Casa",
+      "timestamp": 1796760305
     }
   ]
 }
