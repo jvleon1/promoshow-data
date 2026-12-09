@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-08",
-  "atualizado": 1796767489,
+  "atualizado": 1796781881,
   "destaques": [
     {
       "productNameClean": "Gaiola para Pássaros Calopsita Mansa Viveiro com Poleiros Teto Plástico...",
@@ -56,6 +56,17 @@
       "price": 39.9,
       "nicho": "Beleza_e_Estilo",
       "timestamp": 1796767489
+    },
+    {
+      "productNameClean": "Astgn X Basike Caixa de Som Bluetooth Estéreo 80W Potente...",
+      "priceDiscountRate": 63,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mejq3arh54ow9f",
+      "offerLink": "https://s.shopee.com.br/8VB8APlbt9",
+      "ratingStar": 4.9,
+      "sales": 735,
+      "price": 372.99,
+      "nicho": "Tech_e_Gadgets",
+      "timestamp": 1796781881
     }
   ]
 }
