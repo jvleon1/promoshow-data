@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-09",
-  "atualizado": 1796846701,
+  "atualizado": 1796853892,
   "destaques": [
     {
       "productNameClean": "Areia 4Kg Biodegradável Kadi Grãos Finos para Gatos",
@@ -34,6 +34,17 @@
       "price": 39.99,
       "nicho": "Casa",
       "timestamp": 1796846701
+    },
+    {
+      "productNameClean": "ROMANTIC CROWN Mochlia De Viagem Feminina Multifuncional Impermeável Reforçada Expansível...",
+      "priceDiscountRate": 84,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820mg-msxmjc85ee4n07",
+      "offerLink": "https://s.shopee.com.br/3LT3IrDzDA",
+      "ratingStar": 5,
+      "sales": 3016,
+      "price": 109.98,
+      "nicho": "Beleza_e_Estilo",
+      "timestamp": 1796853892
     }
   ]
 }
