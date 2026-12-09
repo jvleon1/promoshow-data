@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-09",
-  "atualizado": 1796835919,
+  "atualizado": 1796846701,
   "destaques": [
     {
       "productNameClean": "Areia 4Kg Biodegradável Kadi Grãos Finos para Gatos",
@@ -23,6 +23,17 @@
       "price": 168.37,
       "nicho": "Cozinha",
       "timestamp": 1796835919
+    },
+    {
+      "productNameClean": "Lâmpada de Emergência LED Bivolt – Dura 6h sem Energia...",
+      "priceDiscountRate": 80,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820le-mvzs65f2bpj4ef",
+      "offerLink": "https://s.shopee.com.br/5AuhLMvvud",
+      "ratingStar": 4.9,
+      "sales": 9592,
+      "price": 39.99,
+      "nicho": "Casa",
+      "timestamp": 1796846701
     }
   ]
 }
