@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-10",
-  "atualizado": 1796900687,
+  "atualizado": 1796911574,
   "destaques": [
     {
       "productNameClean": "Gaiola Para Codorna Poedeira 10 Aves",
@@ -12,6 +12,17 @@
       "price": 92,
       "nicho": "Pets",
       "timestamp": 1796900687
+    },
+    {
+      "productNameClean": "Máquina Solda Inversor IGBT 250a Sem Gás 3 Em 1...",
+      "priceDiscountRate": 64,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ln-mwicpfmk8mir3a",
+      "offerLink": "https://s.shopee.com.br/4qHs5cqbKk",
+      "ratingStar": 4.9,
+      "sales": 601,
+      "price": 553.41,
+      "nicho": "Ferramentas",
+      "timestamp": 1796911574
     }
   ]
 }
