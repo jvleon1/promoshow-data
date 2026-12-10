@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-10",
-  "atualizado": 1796922320,
+  "atualizado": 1796933103,
   "destaques": [
     {
       "productNameClean": "Gaiola Para Codorna Poedeira 10 Aves",
@@ -34,6 +34,17 @@
       "price": 69,
       "nicho": "Cozinha",
       "timestamp": 1796922320
+    },
+    {
+      "productNameClean": "Gaabor Aspirador de Pó Portátil 2 em 1 16000Pa Sucção...",
+      "priceDiscountRate": 53,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lw-msz0jjjdni13bd",
+      "offerLink": "https://s.shopee.com.br/115A1gwPTe",
+      "ratingStar": 4.9,
+      "sales": 1165,
+      "price": 189,
+      "nicho": "Casa",
+      "timestamp": 1796933103
     }
   ]
 }
