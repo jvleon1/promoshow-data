@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-09",
-  "atualizado": 1796853892,
+  "atualizado": 1796868286,
   "destaques": [
     {
       "productNameClean": "Areia 4Kg Biodegradável Kadi Grãos Finos para Gatos",
@@ -45,6 +45,17 @@
       "price": 109.98,
       "nicho": "Beleza_e_Estilo",
       "timestamp": 1796853892
+    },
+    {
+      "productNameClean": "Uranyx A17 Pro Max 16.128 / 12.128 GB / 12.64...",
+      "priceDiscountRate": 50,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m7-mpl3ipymvcozd4",
+      "offerLink": "https://s.shopee.com.br/9zzxT7LAXB",
+      "ratingStar": 4.8,
+      "sales": 154,
+      "price": 876,
+      "nicho": "Tech_e_Gadgets",
+      "timestamp": 1796868286
     }
   ]
 }
