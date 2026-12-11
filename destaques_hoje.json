@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-11",
-  "atualizado": 1797019498,
+  "atualizado": 1797026680,
   "destaques": [
     {
       "productNameClean": "Cama Caminha Pet Suede Enchimento Siliconado e Zíper Removível",
@@ -45,6 +45,17 @@
       "price": 56.99,
       "nicho": "Casa",
       "timestamp": 1797019498
+    },
+    {
+      "productNameClean": "GOKOCO 3 Em 1 Multifuncional Paramodelar Modelador De Cachos Aparelho...",
+      "priceDiscountRate": 47,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820le-msez9y077cw79b",
+      "offerLink": "https://s.shopee.com.br/A000Nnf3bR",
+      "ratingStar": 4.9,
+      "sales": 1578,
+      "price": 318.7,
+      "nicho": "Beleza_e_Estilo",
+      "timestamp": 1797026680
     }
   ]
 }
