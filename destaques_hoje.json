@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-11",
-  "atualizado": 1797008723,
+  "atualizado": 1797019498,
   "destaques": [
     {
       "productNameClean": "Cama Caminha Pet Suede Enchimento Siliconado e Zíper Removível",
@@ -34,6 +34,17 @@
       "price": 79.4,
       "nicho": "Cozinha",
       "timestamp": 1797008723
+    },
+    {
+      "productNameClean": "Kit de Sacos a Vácuo com Bomba Elétrica Bivolt...",
+      "priceDiscountRate": 71,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m4-mqr9k42i5ukh19",
+      "offerLink": "https://s.shopee.com.br/9KkJWf0UUl",
+      "ratingStar": 4.9,
+      "sales": 3194,
+      "price": 56.99,
+      "nicho": "Casa",
+      "timestamp": 1797019498
     }
   ]
 }
