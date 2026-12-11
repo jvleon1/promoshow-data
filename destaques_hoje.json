@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-10",
-  "atualizado": 1796940278,
+  "atualizado": 1796954680,
   "destaques": [
     {
       "productNameClean": "Gaiola Para Codorna Poedeira 10 Aves",
@@ -56,6 +56,17 @@
       "price": 59,
       "nicho": "Beleza_e_Estilo",
       "timestamp": 1796940278
+    },
+    {
+      "productNameClean": "Tela Para Projetor Portátil 100 Polegadas Dobrável Refletiva 4K Full...",
+      "priceDiscountRate": 80,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l5-mu36m3xlxnur31",
+      "offerLink": "https://s.shopee.com.br/AUwFiDy4w3",
+      "ratingStar": 4.5,
+      "sales": 553,
+      "price": 39.79,
+      "nicho": "Tech_e_Gadgets",
+      "timestamp": 1796954680
     }
   ]
 }
