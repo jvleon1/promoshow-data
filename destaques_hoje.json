@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-12",
-  "atualizado": 1797105897,
+  "atualizado": 1797113083,
   "destaques": [
     {
       "productNameClean": "Areia Biodegradável Kadi Grãos Finos - 4Kg a 10kg",
@@ -45,6 +45,17 @@
       "price": 89.99,
       "nicho": "Casa",
       "timestamp": 1797105897
+    },
+    {
+      "productNameClean": "Camiseta Masculino Light T-shirt Insider",
+      "priceDiscountRate": 71,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825b1-mslhnyfht91jde",
+      "offerLink": "https://s.shopee.com.br/5qAT2gO8fk",
+      "ratingStar": 4.9,
+      "sales": 20492,
+      "price": 54,
+      "nicho": "Beleza_e_Estilo",
+      "timestamp": 1797113083
     }
   ]
 }
