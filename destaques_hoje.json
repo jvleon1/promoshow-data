@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-11",
-  "atualizado": 1797026680,
+  "atualizado": 1797041104,
   "destaques": [
     {
       "productNameClean": "Cama Caminha Pet Suede Enchimento Siliconado e Zíper Removível",
@@ -56,6 +56,17 @@
       "price": 318.7,
       "nicho": "Beleza_e_Estilo",
       "timestamp": 1797026680
+    },
+    {
+      "productNameClean": "Tablet 6GB RAM +128GB HD 10,1 Polegadas Tela Grande PC...",
+      "priceDiscountRate": 51,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820li-mtbusuedcm4j9c",
+      "offerLink": "https://s.shopee.com.br/9fNALqfvmh",
+      "ratingStar": 4.8,
+      "sales": 218,
+      "price": 589.98,
+      "nicho": "Tech_e_Gadgets",
+      "timestamp": 1797041104
     }
   ]
 }
