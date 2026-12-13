@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-13",
-  "atualizado": 1797159882,
+  "atualizado": 1797170763,
   "destaques": [
     {
       "productNameClean": "Mochila Transportadora Pet para Gato e Cachorro Até 10kg Respirável...",
@@ -12,6 +12,17 @@
       "price": 56.8,
       "nicho": "Pets",
       "timestamp": 1797159882
+    },
+    {
+      "productNameClean": "Roçadeira Aparador Cortador De Grama Mato A Gasolina Multifuncional...",
+      "priceDiscountRate": 56,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lk-mou8lp3xdds3a7",
+      "offerLink": "https://s.shopee.com.br/2BHBkUHJmh",
+      "ratingStar": 4.8,
+      "sales": 866,
+      "price": 395.51,
+      "nicho": "Ferramentas",
+      "timestamp": 1797170763
     }
   ]
 }
