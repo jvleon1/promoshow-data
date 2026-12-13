@@ -1,44 +1,5 @@
 [
   {
-    "productNameClean": "Kit Arranhador Para Gatos Protedor Canto 2un Sofá Cama Box",
-    "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-lnj2so8as97ta1",
-    "ratingStar": "4.9",
-    "priceDiscountRate": 46,
-    "price": "34.81",
-    "sales": 818,
-    "offerLink": "https://s.shopee.com.br/8fUfJijbx9",
-    "nicho": "Pets",
-    "timestamp": 1797156918,
-    "precoAnterior": 42.5,
-    "precoAnteriorData": "05/12"
-  },
-  {
-    "productNameClean": "Arranhador Adesivo Protetor Sofá Cama - Carpete Premium 2m x...",
-    "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcs3qtibblz5b7",
-    "ratingStar": "4.8",
-    "priceDiscountRate": 28,
-    "price": "46.6",
-    "sales": 343,
-    "offerLink": "https://s.shopee.com.br/4Vf6MTT2cz",
-    "nicho": "Pets",
-    "timestamp": 1797157277,
-    "precoAnterior": 0,
-    "precoAnteriorData": ""
-  },
-  {
-    "productNameClean": "Comedouro Bebedouro 2 em 1 para Cachorro e Gato Tigela...",
-    "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m8-mn2d1bbidn2a00",
-    "ratingStar": "5",
-    "priceDiscountRate": 51,
-    "price": "33.99",
-    "sales": 538,
-    "offerLink": "https://s.shopee.com.br/5qATx89qUN",
-    "nicho": "Pets",
-    "timestamp": 1797157457,
-    "precoAnterior": 0,
-    "precoAnteriorData": ""
-  },
-  {
     "productNameClean": "Comedouro Elevado Pet Premium Inox Para Cachorro Gato Bebedouro Tigela",
     "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ll-msit3bk26byc58",
     "ratingStar": "4.9",
@@ -2598,5 +2559,44 @@
     "timestamp": 1797156197,
     "precoAnterior": 48.3,
     "precoAnteriorData": "07/12"
+  },
+  {
+    "productNameClean": "Mouse Sem Fio Recarregável LED RGB Ergonômico Conforto Home Office...",
+    "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lc-msekdcgw543ob0",
+    "ratingStar": "4.8",
+    "priceDiscountRate": 33,
+    "price": "22.99",
+    "sales": 575,
+    "offerLink": "https://s.shopee.com.br/6L6lPp31iX",
+    "nicho": "Tech_e_Gadgets",
+    "timestamp": 1797204439,
+    "precoAnterior": 0,
+    "precoAnteriorData": ""
+  },
+  {
+    "productNameClean": "Bolsa Canguru Transporte De Pet Cachorro Gatos Preto Rosa",
+    "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rbmd-m5mww92mlj0gcb",
+    "ratingStar": 4.9,
+    "priceDiscountRate": 5,
+    "price": 37.05,
+    "sales": 473,
+    "offerLink": "https://s.shopee.com.br/4Vf6LRaoUg",
+    "nicho": "Pets",
+    "timestamp": 1797156377,
+    "precoAnterior": 0,
+    "precoAnteriorData": ""
+  },
+  {
+    "productNameClean": "Casa Casinha Plástica Para Cachorro N6 N7 N8 N9 Porte...",
+    "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lg-mujjeazp11q95d",
+    "ratingStar": 4.7,
+    "priceDiscountRate": 39,
+    "price": 101.99,
+    "sales": 460,
+    "offerLink": "https://s.shopee.com.br/2qWsMnB4OF",
+    "nicho": "Pets",
+    "timestamp": 1797156736,
+    "precoAnterior": 0,
+    "precoAnteriorData": ""
   }
 ]
