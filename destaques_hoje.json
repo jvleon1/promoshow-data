@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-13",
-  "atualizado": 1797199478,
+  "atualizado": 1797213881,
   "destaques": [
     {
       "productNameClean": "Mochila Transportadora Pet para Gato e Cachorro Até 10kg Respirável...",
@@ -56,6 +56,17 @@
       "price": 69.9,
       "nicho": "Beleza_e_Estilo",
       "timestamp": 1797199478
+    },
+    {
+      "productNameClean": "Pad 9X Tablet Android Tela Grande 10.5 FHD 6+128GB WiFi...",
+      "priceDiscountRate": 51,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8261t-mlhfbf04jdok02",
+      "offerLink": "https://s.shopee.com.br/7pvZMGEbG0",
+      "ratingStar": 4.7,
+      "sales": 360,
+      "price": 589.98,
+      "nicho": "Tech_e_Gadgets",
+      "timestamp": 1797213881
     }
   ]
 }
