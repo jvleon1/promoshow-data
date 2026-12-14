@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-14",
-  "atualizado": 1797278711,
+  "atualizado": 1797285884,
   "destaques": [
     {
       "productNameClean": "Bolsa de Ombro para Pet Cachorro e Gato Transversal Confortável...",
@@ -45,6 +45,17 @@
       "price": 1296.24,
       "nicho": "Casa",
       "timestamp": 1797278711
+    },
+    {
+      "productNameClean": "Garrafa Térmica WATERSY 500ml - 48h Frio! Perfeita para Academia...",
+      "priceDiscountRate": 76,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lb-msl12l6zbq4k5a",
+      "offerLink": "https://s.shopee.com.br/8KrrC1jkjc",
+      "ratingStar": 5,
+      "sales": 5477,
+      "price": 27.99,
+      "nicho": "Beleza_e_Estilo",
+      "timestamp": 1797285884
     }
   ]
 }
