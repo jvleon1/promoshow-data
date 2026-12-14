@@ -1,44 +1,5 @@
 [
   {
-    "productNameClean": "Shampoo Profissional para Cachorro Neutralizador de Odores 5 Litros Anti...",
-    "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8259n-mqqcmgk2rc3vc5",
-    "ratingStar": "4.9",
-    "priceDiscountRate": 33,
-    "price": "39.9",
-    "sales": 768,
-    "offerLink": "https://s.shopee.com.br/7fc9iMOLUy",
-    "nicho": "Pets",
-    "timestamp": 1797242958,
-    "precoAnterior": 0,
-    "precoAnteriorData": ""
-  },
-  {
-    "productNameClean": "20Kg Areia Sanitária Gato Natural Argila Absorvente Ecológica Antiodor Tradicional...",
-    "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820mg-mqcln46bsg74ac",
-    "ratingStar": "4.9",
-    "priceDiscountRate": 32,
-    "price": "29.9",
-    "sales": 2115,
-    "offerLink": "https://s.shopee.com.br/8VBGiIxx8Y",
-    "nicho": "Pets",
-    "timestamp": 1797243318,
-    "precoAnterior": 0,
-    "precoAnteriorData": ""
-  },
-  {
-    "productNameClean": "Toalha para Pet Personalizado com Nome capuz orelhinha Macho Fêmea",
-    "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lb-mn0bvefoj85ed1",
-    "ratingStar": "4.8",
-    "priceDiscountRate": 7,
-    "price": "28",
-    "sales": 818,
-    "offerLink": "https://s.shopee.com.br/1W1WNqndD1",
-    "nicho": "Pets",
-    "timestamp": 1797243680,
-    "precoAnterior": 0,
-    "precoAnteriorData": ""
-  },
-  {
     "productNameClean": "Colchonete Pet Extra Grande 1,20X0,83 Cachorro e Gato Lavável Fundo...",
     "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820mb-mswriz7rxipxd1",
     "ratingStar": "4.8",
@@ -2596,6 +2557,45 @@
     "offerLink": "https://s.shopee.com.br/9fNE5PxEFq",
     "nicho": "Pets",
     "timestamp": 1797242418,
+    "precoAnterior": 0,
+    "precoAnteriorData": ""
+  },
+  {
+    "productNameClean": "Carregador Externo Portátil 10000mAh com MagSafe e Tela, Recarga por...",
+    "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-82628-mk0f9uh5rv9j69",
+    "ratingStar": "4.5",
+    "priceDiscountRate": 55,
+    "price": "53.99",
+    "sales": 1142,
+    "offerLink": "https://s.shopee.com.br/8KrrOO0FeI",
+    "nicho": "Tech_e_Gadgets",
+    "timestamp": 1797290837,
+    "precoAnterior": 0,
+    "precoAnteriorData": ""
+  },
+  {
+    "productNameClean": "Vaso Aquário Redondo Vidro Transparente Decoração de Mesa Terrário 2,4...",
+    "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhuwtd1qxnnn0d",
+    "ratingStar": 4.9,
+    "priceDiscountRate": 11,
+    "price": 32.99,
+    "sales": 939,
+    "offerLink": "https://s.shopee.com.br/1qeMlECeeP",
+    "nicho": "Pets",
+    "timestamp": 1797242597,
+    "precoAnterior": 0,
+    "precoAnteriorData": ""
+  },
+  {
+    "productNameClean": "Coleira Pet Personalizada para Cachorro Gato Macho Fêmea –...",
+    "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820la-mvqkbqpm84qrce",
+    "ratingStar": 4.9,
+    "priceDiscountRate": 22,
+    "price": 24.99,
+    "sales": 871,
+    "offerLink": "https://s.shopee.com.br/1Cia49z0j",
+    "nicho": "Pets",
+    "timestamp": 1797242778,
     "precoAnterior": 0,
     "precoAnteriorData": ""
   }
