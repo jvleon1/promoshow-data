@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-14",
-  "atualizado": 1797257171,
+  "atualizado": 1797267921,
   "destaques": [
     {
       "productNameClean": "Bolsa de Ombro para Pet Cachorro e Gato Transversal Confortável...",
@@ -23,6 +23,17 @@
       "price": 29.9,
       "nicho": "Ferramentas",
       "timestamp": 1797257171
+    },
+    {
+      "productNameClean": "Gaabor Triturador Processador Carne Legumes 2L 4 Lâminas Aço Tigela...",
+      "priceDiscountRate": 58,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-mck2mbr8g64h4c",
+      "offerLink": "https://s.shopee.com.br/1BOgQ1QltP",
+      "ratingStar": 5,
+      "sales": 1008,
+      "price": 169,
+      "nicho": "Cozinha",
+      "timestamp": 1797267921
     }
   ]
 }
