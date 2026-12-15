@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-14",
-  "atualizado": 1797285884,
+  "atualizado": 1797300287,
   "destaques": [
     {
       "productNameClean": "Bolsa de Ombro para Pet Cachorro e Gato Transversal Confortável...",
@@ -56,6 +56,17 @@
       "price": 27.99,
       "nicho": "Beleza_e_Estilo",
       "timestamp": 1797285884
+    },
+    {
+      "productNameClean": "700W Hoverboard Elétrico Skate Kit Acessórios Com Bluetooth E Led...",
+      "priceDiscountRate": 38,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m8-mvocetmuqbr641",
+      "offerLink": "https://s.shopee.com.br/6q33j34vyz",
+      "ratingStar": 4.9,
+      "sales": 450,
+      "price": 618,
+      "nicho": "Tech_e_Gadgets",
+      "timestamp": 1797300287
     }
   ]
 }
