@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-15",
-  "atualizado": 1797343568,
+  "atualizado": 1797354325,
   "destaques": [
     {
       "productNameClean": "Cama Pet Suspensa Grande Antiumidade, Aço Estável, Anti-Mordida, Respirável, Lavável...",
@@ -23,6 +23,17 @@
       "price": 339.96,
       "nicho": "Ferramentas",
       "timestamp": 1797343568
+    },
+    {
+      "productNameClean": "Gaabor Fritadeira Air Fryer 2,8L 360° Ar Quente Timer 60...",
+      "priceDiscountRate": 70,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lh-mlfuty8ay13bfe",
+      "offerLink": "https://s.shopee.com.br/8KrsXG7KTD",
+      "ratingStar": 4.9,
+      "sales": 217,
+      "price": 209,
+      "nicho": "Cozinha",
+      "timestamp": 1797354325
     }
   ]
 }
