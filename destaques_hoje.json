@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-15",
-  "atualizado": 1797354325,
+  "atualizado": 1797365101,
   "destaques": [
     {
       "productNameClean": "Cama Pet Suspensa Grande Antiumidade, Aço Estável, Anti-Mordida, Respirável, Lavável...",
@@ -34,6 +34,17 @@
       "price": 209,
       "nicho": "Cozinha",
       "timestamp": 1797354325
+    },
+    {
+      "productNameClean": "Sistema de língua portuguesa Fechadura Digital Biométrica Eletronica Touch Biometria",
+      "priceDiscountRate": 67,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8kixnhg3ci919",
+      "offerLink": "https://s.shopee.com.br/4B2JmAXxSp",
+      "ratingStar": 4.8,
+      "sales": 577,
+      "price": 199.99,
+      "nicho": "Casa",
+      "timestamp": 1797365101
     }
   ]
 }
