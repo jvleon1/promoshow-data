@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-15",
-  "atualizado": 1797332696,
+  "atualizado": 1797343568,
   "destaques": [
     {
       "productNameClean": "Cama Pet Suspensa Grande Antiumidade, Aço Estável, Anti-Mordida, Respirável, Lavável...",
@@ -12,6 +12,17 @@
       "price": 69.79,
       "nicho": "Pets",
       "timestamp": 1797332696
+    },
+    {
+      "productNameClean": "Escada telescópica em aço inoxidável 2,6 m-5,1 m para uso...",
+      "priceDiscountRate": 60,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8260y-mmcxvs2f6pz831",
+      "offerLink": "https://s.shopee.com.br/9AQzEf0UCz",
+      "ratingStar": 4.9,
+      "sales": 326,
+      "price": 339.96,
+      "nicho": "Ferramentas",
+      "timestamp": 1797343568
     }
   ]
 }
