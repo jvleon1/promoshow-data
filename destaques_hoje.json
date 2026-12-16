@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-16",
-  "atualizado": 1797419088,
+  "atualizado": 1797429973,
   "destaques": [
     {
       "productNameClean": "Comedouro Elevado Pet com Tigela Inox 450ml Inclinado 15° Ergonômico...",
@@ -12,6 +12,17 @@
       "price": 37.88,
       "nicho": "Pets",
       "timestamp": 1797419088
+    },
+    {
+      "productNameClean": "Esmerilhadeira Lixadeira Angular 115mm 11000rpm",
+      "priceDiscountRate": 79,
+      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mua3tmipjvnp84",
+      "offerLink": "https://s.shopee.com.br/2gDX9WONBX",
+      "ratingStar": 4.7,
+      "sales": 128,
+      "price": 113.99,
+      "nicho": "Ferramentas",
+      "timestamp": 1797429973
     }
   ]
 }
