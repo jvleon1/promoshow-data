@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-16",
-  "atualizado": 1797429973,
+  "atualizado": 1797440728,
   "destaques": [
     {
       "productNameClean": "Comedouro Elevado Pet com Tigela Inox 450ml Inclinado 15° Ergonômico...",
@@ -23,6 +23,17 @@
       "price": 113.99,
       "nicho": "Ferramentas",
       "timestamp": 1797429973
+    },
+    {
+      "productNameClean": "GN-Rechaud Elétrico Buffet 13,5L 1800W 2 ou 3 Cubas Aço...",
+      "priceDiscountRate": 57,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l4-mublndp69c7709",
+      "offerLink": "https://s.shopee.com.br/2BHGhFpoWj",
+      "ratingStar": 4.9,
+      "sales": 297,
+      "price": 259.95,
+      "nicho": "Cozinha",
+      "timestamp": 1797440728
     }
   ]
 }
