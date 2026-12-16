@@ -1,44 +1,5 @@
 [
   {
-    "productNameClean": "Escova de Banho para Pets com Reservatório de Shampoo Silicone...",
-    "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8261a-ml48f4kchssib7",
-    "ratingStar": "4.9",
-    "priceDiscountRate": 7,
-    "price": "26.04",
-    "sales": 1114,
-    "offerLink": "https://s.shopee.com.br/8VBIIzKlDo",
-    "nicho": "Pets",
-    "timestamp": 1797329537,
-    "precoAnterior": 0,
-    "precoAnteriorData": ""
-  },
-  {
-    "productNameClean": "Cama Pet Suspensa Grande Antiumidade, Aço Estável, Anti-Mordida, Respirável, Lavável...",
-    "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8257y-mr0duo4q8jrg62",
-    "ratingStar": "4.9",
-    "priceDiscountRate": 73,
-    "price": "69.79",
-    "sales": 754,
-    "offerLink": "https://s.shopee.com.br/9AQz6Q8z4q",
-    "nicho": "Pets",
-    "timestamp": 1797329718,
-    "precoAnterior": 0,
-    "precoAnteriorData": ""
-  },
-  {
-    "productNameClean": "Roupa Pós Cirúrgica Protetora Pet Premium Castração Cães e Gatos...",
-    "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8259j-mr323lg5x43l49",
-    "ratingStar": "5",
-    "priceDiscountRate": 59,
-    "price": "20",
-    "sales": 146,
-    "offerLink": "https://s.shopee.com.br/2Vu5ANFyzW",
-    "nicho": "Pets",
-    "timestamp": 1797329898,
-    "precoAnterior": 0,
-    "precoAnteriorData": ""
-  },
-  {
     "productNameClean": "Caminha Pets Para Cães e Gatos Super Macia Tamanhos P...",
     "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ll-mt76f2iiwpon62",
     "ratingStar": "4.9",
@@ -2598,5 +2559,44 @@
     "timestamp": 1797328997,
     "precoAnterior": 0,
     "precoAnteriorData": ""
+  },
+  {
+    "productNameClean": "Câmera De Segurança Wi fi App Yoosee Prova D'água Infravermelho...",
+    "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-823on-mpc0y5oez66m21",
+    "ratingStar": "4.9",
+    "priceDiscountRate": 69,
+    "price": "62.99",
+    "sales": 700,
+    "offerLink": "https://s.shopee.com.br/5fr7qqoERy",
+    "nicho": "Tech_e_Gadgets",
+    "timestamp": 1797379399,
+    "precoAnterior": 0,
+    "precoAnteriorData": ""
+  },
+  {
+    "productNameClean": "Oxigenador Para Aquário Compressor De Ar Ultra Silencioso C/ Mangueira...",
+    "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m7-mpu188vrx98gdf",
+    "ratingStar": 4.9,
+    "priceDiscountRate": 16,
+    "price": 35.99,
+    "sales": 216,
+    "offerLink": "https://s.shopee.com.br/3g62Xh5k9y",
+    "nicho": "Pets",
+    "timestamp": 1797329177,
+    "precoAnterior": 0,
+    "precoAnteriorData": ""
+  },
+  {
+    "productNameClean": "Kit 2 Shampoo World Veterinária Dug's Clorexidina Cães & Gatos...",
+    "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgi014tk7j0n3d",
+    "ratingStar": 4.9,
+    "priceDiscountRate": 30,
+    "price": 31.57,
+    "sales": 1624,
+    "offerLink": "https://s.shopee.com.br/20xoYpxtuI",
+    "nicho": "Pets",
+    "timestamp": 1797329357,
+    "precoAnterior": 33.42,
+    "precoAnteriorData": "10/12"
   }
 ]
