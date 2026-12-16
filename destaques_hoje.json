@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-15",
-  "atualizado": 1797372276,
+  "atualizado": 1797386686,
   "destaques": [
     {
       "productNameClean": "Cama Pet Suspensa Grande Antiumidade, Aço Estável, Anti-Mordida, Respirável, Lavável...",
@@ -56,6 +56,17 @@
       "price": 36.99,
       "nicho": "Beleza_e_Estilo",
       "timestamp": 1797372276
+    },
+    {
+      "productNameClean": "Bettdow Teclado Mágico para ipad A16 2025 Pro 11 Air...",
+      "priceDiscountRate": 66,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lc-mrs4kxqf6txg23",
+      "offerLink": "https://s.shopee.com.br/4VfATwRcp4",
+      "ratingStar": 4.9,
+      "sales": 170,
+      "price": 379,
+      "nicho": "Tech_e_Gadgets",
+      "timestamp": 1797386686
     }
   ]
 }
