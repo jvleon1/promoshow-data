@@ -1,57 +1,5 @@
 [
   {
-    "productNameClean": "Caminha Pets Para Cães e Gatos Super Macia Tamanhos P...",
-    "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ll-mt76f2iiwpon62",
-    "ratingStar": "4.9",
-    "priceDiscountRate": 21,
-    "price": "27.49",
-    "sales": 932,
-    "offerLink": "https://s.shopee.com.br/1W1Xyk5bIy",
-    "nicho": "Pets",
-    "timestamp": 1797330078,
-    "precoAnterior": 0,
-    "precoAnteriorData": ""
-  },
-  {
-    "productNameClean": "Aço Inoxidável Fonte para Gatos com Filtro 3.2L Dispensador...",
-    "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7ra1e-m59rwtb0098g4e",
-    "ratingStar": "5",
-    "priceDiscountRate": 60,
-    "price": "115.99",
-    "sales": 1069,
-    "offerLink": "https://s.shopee.com.br/8fUiW7QKs4",
-    "nicho": "Pets",
-    "timestamp": 1797330257,
-    "precoAnterior": 0,
-    "precoAnteriorData": ""
-  },
-  {
-    "productNameClean": "Caixa de Transporte Pet Cachorro Gato Coelho Roedores Aves Filhotes...",
-    "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m5enxdxkwng238",
-    "ratingStar": "4.7",
-    "priceDiscountRate": 43,
-    "price": "24.9",
-    "sales": 1094,
-    "offerLink": "https://s.shopee.com.br/4LLjMMSMwr",
-    "nicho": "Pets",
-    "timestamp": 1797330437,
-    "precoAnterior": 32.28,
-    "precoAnteriorData": "08/12"
-  },
-  {
-    "productNameClean": "Kit Enriquecimento Ambiental 6 Itens Presente de Natal Hamster Coelho...",
-    "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820mc-mvc2cdbti58ja1",
-    "ratingStar": "4.9",
-    "priceDiscountRate": 13,
-    "price": "30.44",
-    "sales": 144,
-    "offerLink": "https://s.shopee.com.br/3qPSlr2eVS",
-    "nicho": "Pets",
-    "timestamp": 1797330797,
-    "precoAnterior": 32.9,
-    "precoAnteriorData": "10/12"
-  },
-  {
     "productNameClean": "Bomba Submersível De 2000L/H 3000L/H 1000L/H Adequada Para Fonte...",
     "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-823p0-monupm8dqu4h97",
     "ratingStar": "4.7",
@@ -2598,5 +2546,57 @@
     "timestamp": 1797329357,
     "precoAnterior": 33.42,
     "precoAnteriorData": "10/12"
+  },
+  {
+    "productNameClean": "Bettdow Teclado Mágico para ipad A16 2025 Pro 11 Air...",
+    "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lc-mrs4kxqf6txg23",
+    "ratingStar": "4.9",
+    "priceDiscountRate": 66,
+    "price": "379",
+    "sales": 170,
+    "offerLink": "https://s.shopee.com.br/4VfATwRcp4",
+    "nicho": "Tech_e_Gadgets",
+    "timestamp": 1797380478,
+    "precoAnterior": 0,
+    "precoAnteriorData": ""
+  },
+  {
+    "productNameClean": "Escova de Banho para Pets com Reservatório de Shampoo Silicone...",
+    "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8261a-ml48f4kchssib7",
+    "ratingStar": 4.9,
+    "priceDiscountRate": 7,
+    "price": 26.04,
+    "sales": 1114,
+    "offerLink": "https://s.shopee.com.br/8VBIIzKlDo",
+    "nicho": "Pets",
+    "timestamp": 1797329537,
+    "precoAnterior": 0,
+    "precoAnteriorData": ""
+  },
+  {
+    "productNameClean": "Cama Pet Suspensa Grande Antiumidade, Aço Estável, Anti-Mordida, Respirável, Lavável...",
+    "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8257y-mr0duo4q8jrg62",
+    "ratingStar": 4.9,
+    "priceDiscountRate": 73,
+    "price": 69.79,
+    "sales": 754,
+    "offerLink": "https://s.shopee.com.br/9AQz6Q8z4q",
+    "nicho": "Pets",
+    "timestamp": 1797329718,
+    "precoAnterior": 0,
+    "precoAnteriorData": ""
+  },
+  {
+    "productNameClean": "Roupa Pós Cirúrgica Protetora Pet Premium Castração Cães e Gatos...",
+    "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8259j-mr323lg5x43l49",
+    "ratingStar": 5,
+    "priceDiscountRate": 59,
+    "price": 20,
+    "sales": 146,
+    "offerLink": "https://s.shopee.com.br/2Vu5ANFyzW",
+    "nicho": "Pets",
+    "timestamp": 1797329897,
+    "precoAnterior": 0,
+    "precoAnteriorData": ""
   }
 ]
