@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-16",
-  "atualizado": 1797451513,
+  "atualizado": 1797458687,
   "destaques": [
     {
       "productNameClean": "Comedouro Elevado Pet com Tigela Inox 450ml Inclinado 15° Ergonômico...",
@@ -45,6 +45,17 @@
       "price": 39.99,
       "nicho": "Casa",
       "timestamp": 1797451513
+    },
+    {
+      "productNameClean": "ROMANTIC CROWN Mochila Viagem Feminina Masculina Multifuncional Reforçada Impermeável Expansível...",
+      "priceDiscountRate": 63,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lv-mt38wyvxh81x6a",
+      "offerLink": "https://s.shopee.com.br/50bSUcwqPN",
+      "ratingStar": 5,
+      "sales": 6127,
+      "price": 109.99,
+      "nicho": "Beleza_e_Estilo",
+      "timestamp": 1797458687
     }
   ]
 }
