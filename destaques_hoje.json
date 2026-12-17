@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-17",
-  "atualizado": 1797516394,
+  "atualizado": 1797537905,
   "destaques": [
     {
       "productNameClean": "Gaiola Hamster 3 Andares Tubo Luxo Labirinto Grande Hamster Acessórios",
@@ -23,6 +23,17 @@
       "price": 225.9,
       "nicho": "Ferramentas",
       "timestamp": 1797516394
+    },
+    {
+      "productNameClean": "Gaabor Ferro de passar a vapor portátil em aço inoxidável...",
+      "priceDiscountRate": 56,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-mc2ahll85l1hb0",
+      "offerLink": "https://s.shopee.com.br/9KkT4yNpax",
+      "ratingStar": 4.9,
+      "sales": 1529,
+      "price": 159,
+      "nicho": "Casa",
+      "timestamp": 1797537905
     }
   ]
 }
