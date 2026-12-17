@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-16",
-  "atualizado": 1797458687,
+  "atualizado": 1797473089,
   "destaques": [
     {
       "productNameClean": "Comedouro Elevado Pet com Tigela Inox 450ml Inclinado 15° Ergonômico...",
@@ -56,6 +56,17 @@
       "price": 109.99,
       "nicho": "Beleza_e_Estilo",
       "timestamp": 1797458687
+    },
+    {
+      "productNameClean": "Astgn X Basike Caixa de Som Bluetooth Estéreo 80W Potente...",
+      "priceDiscountRate": 64,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mejq3arh54ow9f",
+      "offerLink": "https://s.shopee.com.br/8poBG27LMW",
+      "ratingStar": 4.9,
+      "sales": 720,
+      "price": 358.6,
+      "nicho": "Tech_e_Gadgets",
+      "timestamp": 1797473089
     }
   ]
 }
