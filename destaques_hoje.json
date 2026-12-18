@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-18",
-  "atualizado": 1797591878,
+  "atualizado": 1797602770,
   "destaques": [
     {
       "productNameClean": "Gaiola Para Hamster Desmontável Casa Teto Plástico",
@@ -12,6 +12,17 @@
       "price": 139.9,
       "nicho": "Pets",
       "timestamp": 1797591878
+    },
+    {
+      "productNameClean": "Martelete Rotativo Furadeira Martelo Rompedor de Impacto 1200w 12 peças...",
+      "priceDiscountRate": 67,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l6-mqgn3lhz02khb6",
+      "offerLink": "https://s.shopee.com.br/4fyeiyhy4H",
+      "ratingStar": 4.9,
+      "sales": 763,
+      "price": 249.67,
+      "nicho": "Ferramentas",
+      "timestamp": 1797602770
     }
   ]
 }
