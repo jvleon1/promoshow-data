@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-17",
-  "atualizado": 1797545090,
+  "atualizado": 1797559475,
   "destaques": [
     {
       "productNameClean": "Gaiola Hamster 3 Andares Tubo Luxo Labirinto Grande Hamster Acessórios",
@@ -45,6 +45,17 @@
       "price": 94,
       "nicho": "Beleza_e_Estilo",
       "timestamp": 1797545090
+    },
+    {
+      "productNameClean": "Caixa de som Bluetooth Portátil Com Led RGB Portátil FM...",
+      "priceDiscountRate": 60,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-lqo1mmf95gcjc2",
+      "offerLink": "https://s.shopee.com.br/8AYW3HpU34",
+      "ratingStar": 4.8,
+      "sales": 3604,
+      "price": 119.96,
+      "nicho": "Tech_e_Gadgets",
+      "timestamp": 1797559475
     }
   ]
 }
