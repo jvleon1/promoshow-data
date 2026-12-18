@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-18",
-  "atualizado": 1797602770,
+  "atualizado": 1797613515,
   "destaques": [
     {
       "productNameClean": "Gaiola Para Hamster Desmontável Casa Teto Plástico",
@@ -23,6 +23,17 @@
       "price": 249.67,
       "nicho": "Ferramentas",
       "timestamp": 1797602770
+    },
+    {
+      "productNameClean": "Air Fryer Premium Painel Touch Fritadeira Sem Óleo 3,5l 900w...",
+      "priceDiscountRate": 60,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820li-mooackkrp8ue39",
+      "offerLink": "https://s.shopee.com.br/AUwRnJt8es",
+      "ratingStar": 4.8,
+      "sales": 929,
+      "price": 189.99,
+      "nicho": "Cozinha",
+      "timestamp": 1797613515
     }
   ]
 }
