@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-20",
-  "atualizado": 1797797094,
+  "atualizado": 1797804277,
   "destaques": [
     {
       "productNameClean": "Casinha Playpen Para Gatos e Cães Dobrável Portátil, Vários Tamanhos...",
@@ -45,6 +45,17 @@
       "price": 128.99,
       "nicho": "Casa",
       "timestamp": 1797797094
+    },
+    {
+      "productNameClean": "Depilador Feminino Elétrico 5 em 1 Corpo Rosto Aparador Pelos...",
+      "priceDiscountRate": 86,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l8-mtdp1wgjdfr48d",
+      "offerLink": "https://s.shopee.com.br/2qX4JRWb85",
+      "ratingStar": 4.9,
+      "sales": 2039,
+      "price": 69.98,
+      "nicho": "Beleza_e_Estilo",
+      "timestamp": 1797804277
     }
   ]
 }
