@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-20",
-  "atualizado": 1797764679,
+  "atualizado": 1797775568,
   "destaques": [
     {
       "productNameClean": "Casinha Playpen Para Gatos e Cães Dobrável Portátil, Vários Tamanhos...",
@@ -12,6 +12,17 @@
       "price": 54.99,
       "nicho": "Pets",
       "timestamp": 1797764679
+    },
+    {
+      "productNameClean": "Martelo Rompedor Eletrico De Concreto 2200w 110v/220v Dobevi",
+      "priceDiscountRate": 58,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lg-ms27uugjafid75",
+      "offerLink": "https://s.shopee.com.br/7VItJCXPQx",
+      "ratingStar": 4.9,
+      "sales": 444,
+      "price": 420,
+      "nicho": "Ferramentas",
+      "timestamp": 1797775568
     }
   ]
 }
