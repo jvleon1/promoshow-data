@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-21",
-  "atualizado": 1797861970,
+  "atualizado": 1797872704,
   "destaques": [
     {
       "productNameClean": "Ratoeira Gaiola Metálica Reutilizável – Captura Segura e Humanizada",
@@ -23,6 +23,17 @@
       "price": 459.9,
       "nicho": "Ferramentas",
       "timestamp": 1797861970
+    },
+    {
+      "productNameClean": "FORNO ELÉTRICO DE EMBUTIR PHILCO PFE47E PRETO COM BORDAS INOX...",
+      "priceDiscountRate": 39,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m7mead6e1hky82",
+      "offerLink": "https://s.shopee.com.br/8poIcZqTPs",
+      "ratingStar": 4.9,
+      "sales": 123,
+      "price": 868.48,
+      "nicho": "Cozinha",
+      "timestamp": 1797872704
     }
   ]
 }
