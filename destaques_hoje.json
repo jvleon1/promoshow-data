@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-21",
-  "atualizado": 1797872704,
+  "atualizado": 1797883497,
   "destaques": [
     {
       "productNameClean": "Ratoeira Gaiola Metálica Reutilizável – Captura Segura e Humanizada",
@@ -34,6 +34,17 @@
       "price": 868.48,
       "nicho": "Cozinha",
       "timestamp": 1797872704
+    },
+    {
+      "productNameClean": "Gaabor 127V/220V Aspirador de Pó Portátil 2 em 1 16000Pa...",
+      "priceDiscountRate": 53,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m5-mwl35qvsary8cc",
+      "offerLink": "https://s.shopee.com.br/8Ks2HvtUHC",
+      "ratingStar": 4.9,
+      "sales": 792,
+      "price": 189,
+      "nicho": "Casa",
+      "timestamp": 1797883497
     }
   ]
 }
