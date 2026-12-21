@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-20",
-  "atualizado": 1797804277,
+  "atualizado": 1797818681,
   "destaques": [
     {
       "productNameClean": "Casinha Playpen Para Gatos e Cães Dobrável Portátil, Vários Tamanhos...",
@@ -56,6 +56,17 @@
       "price": 69.98,
       "nicho": "Beleza_e_Estilo",
       "timestamp": 1797804277
+    },
+    {
+      "productNameClean": "BML Celular Smartphone 12+512GB De RAM (+ 8 Dinâmicas) AI...",
+      "priceDiscountRate": 56,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820la-msuo2nfsb1fob5",
+      "offerLink": "https://s.shopee.com.br/6VQMq4UbPK",
+      "ratingStar": 4.6,
+      "sales": 139,
+      "price": 1321,
+      "nicho": "Tech_e_Gadgets",
+      "timestamp": 1797818681
     }
   ]
 }
