@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-21",
-  "atualizado": 1797851079,
+  "atualizado": 1797861970,
   "destaques": [
     {
       "productNameClean": "Ratoeira Gaiola Metálica Reutilizável – Captura Segura e Humanizada",
@@ -12,6 +12,17 @@
       "price": 28.6,
       "nicho": "Pets",
       "timestamp": 1797851079
+    },
+    {
+      "productNameClean": "Máquina Solda Sem Gás 200A Syn Mig +Ai Mig+Tig+Mma 4...",
+      "priceDiscountRate": 77,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mftbu3equww050",
+      "offerLink": "https://s.shopee.com.br/6AnXEHjvNi",
+      "ratingStar": 4.9,
+      "sales": 427,
+      "price": 459.9,
+      "nicho": "Ferramentas",
+      "timestamp": 1797861970
     }
   ]
 }
