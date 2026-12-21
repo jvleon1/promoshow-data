@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-21",
-  "atualizado": 1797883497,
+  "atualizado": 1797890688,
   "destaques": [
     {
       "productNameClean": "Ratoeira Gaiola Metálica Reutilizável – Captura Segura e Humanizada",
@@ -45,6 +45,17 @@
       "price": 189,
       "nicho": "Casa",
       "timestamp": 1797883497
+    },
+    {
+      "productNameClean": "Kit C/3 e C/2 Regata Premium Masculina Modelo Americano Canelada...",
+      "priceDiscountRate": 80,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjfk58ht1lhda4",
+      "offerLink": "https://s.shopee.com.br/9KkZZ816Uo",
+      "ratingStar": 4.7,
+      "sales": 159,
+      "price": 39.9,
+      "nicho": "Beleza_e_Estilo",
+      "timestamp": 1797890688
     }
   ]
 }
