@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-22",
-  "atualizado": 1797937474,
+  "atualizado": 1797948372,
   "destaques": [
     {
       "productNameClean": "78 x 62cm Tapete Higiênico EVA Coletor de Areia...",
@@ -12,6 +12,17 @@
       "price": 30.99,
       "nicho": "Pets",
       "timestamp": 1797937474
+    },
+    {
+      "productNameClean": "Máquina de Solda Inversora MMA-250 250A Bivolt Portátil com Kit...",
+      "priceDiscountRate": 67,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lj-mut2o6ceh2bk3a",
+      "offerLink": "https://s.shopee.com.br/6fjpVFGFns",
+      "ratingStar": 4.9,
+      "sales": 150,
+      "price": 219,
+      "nicho": "Ferramentas",
+      "timestamp": 1797948372
     }
   ]
 }
