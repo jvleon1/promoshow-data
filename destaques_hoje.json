@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-21",
-  "atualizado": 1797890688,
+  "atualizado": 1797905087,
   "destaques": [
     {
       "productNameClean": "Ratoeira Gaiola Metálica Reutilizável – Captura Segura e Humanizada",
@@ -56,6 +56,17 @@
       "price": 39.9,
       "nicho": "Beleza_e_Estilo",
       "timestamp": 1797890688
+    },
+    {
+      "productNameClean": "Tablet 6GB RAM +128GB HD 10,1 Polegadas Tela Grande PC...",
+      "priceDiscountRate": 51,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820li-mtbusuedcm4j9c",
+      "offerLink": "https://s.shopee.com.br/1gL8fSYPFX",
+      "ratingStar": 4.8,
+      "sales": 251,
+      "price": 589.98,
+      "nicho": "Tech_e_Gadgets",
+      "timestamp": 1797905087
     }
   ]
 }
