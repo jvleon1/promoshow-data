@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-23",
-  "atualizado": 1798056291,
+  "atualizado": 1798063480,
   "destaques": [
     {
       "productNameClean": "Kit 10 Unidades Bebedouros Automáticos Para Aves Galinhas Codornas",
@@ -45,6 +45,17 @@
       "price": 659.9,
       "nicho": "Casa",
       "timestamp": 1798056291
+    },
+    {
+      "productNameClean": "【Quente】 Limpador de língua para remover a saburra lingual, inibir...",
+      "priceDiscountRate": 79,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-823pb-mp4n4dz6l3pe44",
+      "offerLink": "https://s.shopee.com.br/Lpo2zKYhq",
+      "ratingStar": 4.7,
+      "sales": 104,
+      "price": 32.51,
+      "nicho": "Beleza_e_Estilo",
+      "timestamp": 1798063480
     }
   ]
 }
