@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-23",
-  "atualizado": 1798045511,
+  "atualizado": 1798056291,
   "destaques": [
     {
       "productNameClean": "Kit 10 Unidades Bebedouros Automáticos Para Aves Galinhas Codornas",
@@ -34,6 +34,17 @@
       "price": 525.26,
       "nicho": "Cozinha",
       "timestamp": 1798045511
+    },
+    {
+      "productNameClean": "Cômoda 8 Gavetas com Pés Georgia Moval 147cm",
+      "priceDiscountRate": 31,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lu-msjxqjovlouea4",
+      "offerLink": "https://s.shopee.com.br/60UAjHVaaH",
+      "ratingStar": 4.8,
+      "sales": 679,
+      "price": 659.9,
+      "nicho": "Casa",
+      "timestamp": 1798056291
     }
   ]
 }
