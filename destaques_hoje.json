@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-22",
-  "atualizado": 1797977077,
+  "atualizado": 1797991477,
   "destaques": [
     {
       "productNameClean": "78 x 62cm Tapete Higiênico EVA Coletor de Areia...",
@@ -56,6 +56,17 @@
       "price": 70.27,
       "nicho": "Beleza_e_Estilo",
       "timestamp": 1797977077
+    },
+    {
+      "productNameClean": "Projetor HY300 Original Portátil Smart Android 11 4K Ultra HD...",
+      "priceDiscountRate": 59,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-lpxmay8ur8yv0e",
+      "offerLink": "https://s.shopee.com.br/AKd8dzEXNa",
+      "ratingStar": 4.8,
+      "sales": 129,
+      "price": 204.99,
+      "nicho": "Tech_e_Gadgets",
+      "timestamp": 1797991477
     }
   ]
 }
