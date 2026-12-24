@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-24",
-  "atualizado": 1798110281,
+  "atualizado": 1798121170,
   "destaques": [
     {
       "productNameClean": "Cadeirinha Cadeira Assento Pet de Carro para Cães Cachorro, gatos...",
@@ -12,6 +12,17 @@
       "price": 44.9,
       "nicho": "Pets",
       "timestamp": 1798110281
+    },
+    {
+      "productNameClean": "Lixadeira Elétrica Roto Orbital 300W 18 Lixas Acessórios Inclusos 127V...",
+      "priceDiscountRate": 55,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820li-msm61tkhn3t098",
+      "offerLink": "https://s.shopee.com.br/1BOw8iGaRd",
+      "ratingStar": 4.9,
+      "sales": 453,
+      "price": 179.49,
+      "nicho": "Ferramentas",
+      "timestamp": 1798121170
     }
   ]
 }
