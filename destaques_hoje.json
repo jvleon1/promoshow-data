@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-24",
-  "atualizado": 1798121170,
+  "atualizado": 1798131910,
   "destaques": [
     {
       "productNameClean": "Cadeirinha Cadeira Assento Pet de Carro para Cães Cachorro, gatos...",
@@ -23,6 +23,17 @@
       "price": 179.49,
       "nicho": "Ferramentas",
       "timestamp": 1798121170
+    },
+    {
+      "productNameClean": "Micro-ondas Mondial Mo-01-21-e 1200w 21 Litros",
+      "priceDiscountRate": 53,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9zqs2hxtuki59",
+      "offerLink": "https://s.shopee.com.br/LppJ4VJKH",
+      "ratingStar": 4.9,
+      "sales": 108,
+      "price": 609.99,
+      "nicho": "Cozinha",
+      "timestamp": 1798131910
     }
   ]
 }
