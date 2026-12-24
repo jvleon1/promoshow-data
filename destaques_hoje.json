@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-24",
-  "atualizado": 1798131910,
+  "atualizado": 1798142690,
   "destaques": [
     {
       "productNameClean": "Cadeirinha Cadeira Assento Pet de Carro para Cães Cachorro, gatos...",
@@ -34,6 +34,17 @@
       "price": 609.99,
       "nicho": "Cozinha",
       "timestamp": 1798131910
+    },
+    {
+      "productNameClean": "Cabeceira Modular + Painel Ripado MDF Para Cama Box Casal...",
+      "priceDiscountRate": 72,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhqba8eq6lfnfc",
+      "offerLink": "https://s.shopee.com.br/907ntH0OD1",
+      "ratingStar": 4.8,
+      "sales": 8167,
+      "price": 27.99,
+      "nicho": "Casa",
+      "timestamp": 1798142690
     }
   ]
 }
