@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-25",
-  "atualizado": 1798218302,
+  "atualizado": 1798229094,
   "destaques": [
     {
       "productNameClean": "Gaiola Hamster 3 Andares Tubo Luxo Labirinto Grande Hamster Acessórios",
@@ -34,6 +34,17 @@
       "price": 159.49,
       "nicho": "Cozinha",
       "timestamp": 1798218302
+    },
+    {
+      "productNameClean": "Cadeira de Escritório Ergonômica Giratória Presidente com Apoio Lombar, Braços...",
+      "priceDiscountRate": 67,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lf-mtdzril7oa2r94",
+      "offerLink": "https://s.shopee.com.br/3g6J2ay0xf",
+      "ratingStar": 4.7,
+      "sales": 417,
+      "price": 399.9,
+      "nicho": "Casa",
+      "timestamp": 1798229094
     }
   ]
 }
