@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-25",
-  "atualizado": 1798196676,
+  "atualizado": 1798207564,
   "destaques": [
     {
       "productNameClean": "Gaiola Hamster 3 Andares Tubo Luxo Labirinto Grande Hamster Acessórios",
@@ -12,6 +12,17 @@
       "price": 149.89,
       "nicho": "Pets",
       "timestamp": 1798196676
+    },
+    {
+      "productNameClean": "Lavadora de Alta Pressão Bivolt Portátil Profissional Sem Fio Recarregável...",
+      "priceDiscountRate": 63,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820la-mojv3sstr5z99d",
+      "offerLink": "https://s.shopee.com.br/gSh5O90eL",
+      "ratingStar": 4.6,
+      "sales": 1173,
+      "price": 118.99,
+      "nicho": "Ferramentas",
+      "timestamp": 1798207564
     }
   ]
 }
