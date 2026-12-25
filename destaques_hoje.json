@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-24",
-  "atualizado": 1798149876,
+  "atualizado": 1798164272,
   "destaques": [
     {
       "productNameClean": "Cadeirinha Cadeira Assento Pet de Carro para Cães Cachorro, gatos...",
@@ -56,6 +56,17 @@
       "price": 109.99,
       "nicho": "Beleza_e_Estilo",
       "timestamp": 1798149876
+    },
+    {
+      "productNameClean": "Tablet 5G Android 15 11.6 Polegadas 12GB RAM 512GB ROM...",
+      "priceDiscountRate": 83,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l8-mun9kkc872f6d2",
+      "offerLink": "https://s.shopee.com.br/6VQTESP2Ap",
+      "ratingStar": 4.8,
+      "sales": 285,
+      "price": 839.99,
+      "nicho": "Tech_e_Gadgets",
+      "timestamp": 1798164272
     }
   ]
 }
