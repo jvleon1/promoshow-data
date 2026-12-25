@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-25",
-  "atualizado": 1798229094,
+  "atualizado": 1798236272,
   "destaques": [
     {
       "productNameClean": "Gaiola Hamster 3 Andares Tubo Luxo Labirinto Grande Hamster Acessórios",
@@ -45,6 +45,17 @@
       "price": 399.9,
       "nicho": "Casa",
       "timestamp": 1798229094
+    },
+    {
+      "productNameClean": "TOMI MITO Bolsa Tote Feminina Grande para Escritório e Trabalho...",
+      "priceDiscountRate": 60,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lb-mrfm9j7mtuyv9b",
+      "offerLink": "https://s.shopee.com.br/BWQzzV0hh",
+      "ratingStar": 4.9,
+      "sales": 344,
+      "price": 74.99,
+      "nicho": "Beleza_e_Estilo",
+      "timestamp": 1798236272
     }
   ]
 }
