@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-25",
-  "atualizado": 1798207564,
+  "atualizado": 1798218302,
   "destaques": [
     {
       "productNameClean": "Gaiola Hamster 3 Andares Tubo Luxo Labirinto Grande Hamster Acessórios",
@@ -23,6 +23,17 @@
       "price": 118.99,
       "nicho": "Ferramentas",
       "timestamp": 1798207564
+    },
+    {
+      "productNameClean": "Panela Elétrica de Arroz Itatiaia 8 Xícaras Inox 1,5L",
+      "priceDiscountRate": 68,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lh-muxminkmohdvad",
+      "offerLink": "https://s.shopee.com.br/4VfPui0GlW",
+      "ratingStar": 4.9,
+      "sales": 698,
+      "price": 159.49,
+      "nicho": "Cozinha",
+      "timestamp": 1798218302
     }
   ]
 }
