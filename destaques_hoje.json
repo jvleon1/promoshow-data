@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-26",
-  "atualizado": 1798283081,
+  "atualizado": 1798293968,
   "destaques": [
     {
       "productNameClean": "Gaiola para Pássaros Calopsita Mansa Viveiro com Poleiros Teto Plástico...",
@@ -12,6 +12,17 @@
       "price": 109.9,
       "nicho": "Pets",
       "timestamp": 1798283081
+    },
+    {
+      "productNameClean": "Moto Serra Elétrica 12 Polegadas Potente 3000W Brushless Com 2...",
+      "priceDiscountRate": 68,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l4-mpnykewkfjeqb6",
+      "offerLink": "https://s.shopee.com.br/7AgCOZlpNH",
+      "ratingStar": 4.8,
+      "sales": 274,
+      "price": 325,
+      "nicho": "Ferramentas",
+      "timestamp": 1798293968
     }
   ]
 }
