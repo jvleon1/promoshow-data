@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-26",
-  "atualizado": 1798293968,
+  "atualizado": 1798304711,
   "destaques": [
     {
       "productNameClean": "Gaiola para Pássaros Calopsita Mansa Viveiro com Poleiros Teto Plástico...",
@@ -23,6 +23,17 @@
       "price": 325,
       "nicho": "Ferramentas",
       "timestamp": 1798293968
+    },
+    {
+      "productNameClean": "Jogo de Panelas 4 Peças Indução Gás Conjunto de Panelas...",
+      "priceDiscountRate": 82,
+      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-7ras8-md784kyrb815e7",
+      "offerLink": "https://s.shopee.com.br/70MmRirXLK",
+      "ratingStar": 4.9,
+      "sales": 248,
+      "price": 358.99,
+      "nicho": "Cozinha",
+      "timestamp": 1798304711
     }
   ]
 }
