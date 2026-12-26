@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-26",
-  "atualizado": 1798304711,
+  "atualizado": 1798315494,
   "destaques": [
     {
       "productNameClean": "Gaiola para Pássaros Calopsita Mansa Viveiro com Poleiros Teto Plástico...",
@@ -34,6 +34,17 @@
       "price": 358.99,
       "nicho": "Cozinha",
       "timestamp": 1798304711
+    },
+    {
+      "productNameClean": "Mesa de Canto Escrivaninha Escritório Home Office em L 110cm...",
+      "priceDiscountRate": 54,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m5-muhry5imjfnmf2",
+      "offerLink": "https://s.shopee.com.br/1D2HA22yF",
+      "ratingStar": 4.5,
+      "sales": 4958,
+      "price": 139,
+      "nicho": "Casa",
+      "timestamp": 1798315494
     }
   ]
 }
