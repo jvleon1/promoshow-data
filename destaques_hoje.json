@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-25",
-  "atualizado": 1798236272,
+  "atualizado": 1798250678,
   "destaques": [
     {
       "productNameClean": "Gaiola Hamster 3 Andares Tubo Luxo Labirinto Grande Hamster Acessórios",
@@ -56,6 +56,17 @@
       "price": 74.99,
       "nicho": "Beleza_e_Estilo",
       "timestamp": 1798236272
+    },
+    {
+      "productNameClean": "smartwatch GPS BETTDOW Com Aplicativos AI Integrados , Resistência À...",
+      "priceDiscountRate": 64,
+      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mo6pfixw88aw29",
+      "offerLink": "https://s.shopee.com.br/1BOyS6Wqkq",
+      "ratingStar": 4.9,
+      "sales": 904,
+      "price": 286.99,
+      "nicho": "Tech_e_Gadgets",
+      "timestamp": 1798250678
     }
   ]
 }
