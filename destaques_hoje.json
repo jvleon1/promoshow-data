@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-26",
-  "atualizado": 1798322687,
+  "atualizado": 1798337075,
   "destaques": [
     {
       "productNameClean": "Gaiola para Pássaros Calopsita Mansa Viveiro com Poleiros Teto Plástico...",
@@ -56,6 +56,17 @@
       "price": 69.9,
       "nicho": "Beleza_e_Estilo",
       "timestamp": 1798322687
+    },
+    {
+      "productNameClean": "Mini unidade Flash TYPE-C 128 GB/1 TB/2 TB USB3.0 pen...",
+      "priceDiscountRate": 74,
+      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-ml7fr87jvchs9f",
+      "offerLink": "https://s.shopee.com.br/3g6L0yLw41",
+      "ratingStar": 4.8,
+      "sales": 297,
+      "price": 26.91,
+      "nicho": "Tech_e_Gadgets",
+      "timestamp": 1798337075
     }
   ]
 }
