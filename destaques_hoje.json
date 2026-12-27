@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-27",
-  "atualizado": 1798369472,
+  "atualizado": 1798380368,
   "destaques": [
     {
       "productNameClean": "Gaiola Grande Móvel de Dois ou Três Andares com Teto...",
@@ -12,6 +12,17 @@
       "price": 299,
       "nicho": "Pets",
       "timestamp": 1798369472
+    },
+    {
+      "productNameClean": "Martelo Rompedor Eletrico De Concreto 2200w 110v/220v Dobevi",
+      "priceDiscountRate": 57,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lg-ms27uugjafid75",
+      "offerLink": "https://s.shopee.com.br/AAJpfz6fDD",
+      "ratingStar": 4.9,
+      "sales": 402,
+      "price": 433.99,
+      "nicho": "Ferramentas",
+      "timestamp": 1798380368
     }
   ]
 }
