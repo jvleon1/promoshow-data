@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-27",
-  "atualizado": 1798380368,
+  "atualizado": 1798391105,
   "destaques": [
     {
       "productNameClean": "Gaiola Grande Móvel de Dois ou Três Andares com Teto...",
@@ -23,6 +23,17 @@
       "price": 433.99,
       "nicho": "Ferramentas",
       "timestamp": 1798380368
+    },
+    {
+      "productNameClean": "Panela de Pressão Inox 304 100kPa Cozinha Rápida para Indução...",
+      "priceDiscountRate": 64,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lr-mrzlw2b0rvgla8",
+      "offerLink": "https://s.shopee.com.br/80FI0bm89Y",
+      "ratingStar": 4.9,
+      "sales": 788,
+      "price": 269.88,
+      "nicho": "Cozinha",
+      "timestamp": 1798391105
     }
   ]
 }
