@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-28",
-  "atualizado": 1798488297,
+  "atualizado": 1798495479,
   "destaques": [
     {
       "productNameClean": "Roupa Papai Noel Cachorro Macho Natal Pet com Cinto...",
@@ -45,6 +45,17 @@
       "price": 479.94,
       "nicho": "Casa",
       "timestamp": 1798488297
+    },
+    {
+      "productNameClean": "ROMANTIC CROWN Mochila Viagem Feminina Masculina Multifuncional Reforçada Impermeável Expansível...",
+      "priceDiscountRate": 63,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lv-mt38wyvxh81x6a",
+      "offerLink": "https://s.shopee.com.br/6L79BhhXGP",
+      "ratingStar": 5,
+      "sales": 5952,
+      "price": 109.99,
+      "nicho": "Beleza_e_Estilo",
+      "timestamp": 1798495479
     }
   ]
 }
