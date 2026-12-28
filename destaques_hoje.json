@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-28",
-  "atualizado": 1798455872,
+  "atualizado": 1798466771,
   "destaques": [
     {
       "productNameClean": "Roupa Papai Noel Cachorro Macho Natal Pet com Cinto...",
@@ -12,6 +12,17 @@
       "price": 36.99,
       "nicho": "Pets",
       "timestamp": 1798455872
+    },
+    {
+      "productNameClean": "Cortador De Grama Elétrico Sem Fio Portátil Com Duas Baterias...",
+      "priceDiscountRate": 68,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l7-mspvqixx94hz51",
+      "offerLink": "https://s.shopee.com.br/AKdHOeIRKU",
+      "ratingStar": 4.8,
+      "sales": 255,
+      "price": 129.99,
+      "nicho": "Ferramentas",
+      "timestamp": 1798466771
     }
   ]
 }
