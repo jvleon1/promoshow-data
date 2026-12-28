@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-28",
-  "atualizado": 1798466771,
+  "atualizado": 1798477509,
   "destaques": [
     {
       "productNameClean": "Roupa Papai Noel Cachorro Macho Natal Pet com Cinto...",
@@ -23,6 +23,17 @@
       "price": 129.99,
       "nicho": "Ferramentas",
       "timestamp": 1798466771
+    },
+    {
+      "productNameClean": "Gaabor Fritadeira Air Fryer 2,8L 360° Ar Quente Timer 60...",
+      "priceDiscountRate": 67,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lh-mlfuty8ay13bfe",
+      "offerLink": "https://s.shopee.com.br/9KkkRe30O3",
+      "ratingStar": 4.9,
+      "sales": 115,
+      "price": 229,
+      "nicho": "Cozinha",
+      "timestamp": 1798477509
     }
   ]
 }
