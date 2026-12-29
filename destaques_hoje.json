@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-29",
-  "atualizado": 1798563915,
+  "atualizado": 1798574709,
   "destaques": [
     {
       "productNameClean": "Casa Casinha Plastica De Cachorro Cães N6 Desmontável",
@@ -34,6 +34,17 @@
       "price": 89.88,
       "nicho": "Cozinha",
       "timestamp": 1798563915
+    },
+    {
+      "productNameClean": "kIT 2 Cadeira Lua Decorativa Poltrona Lua Sala de Estar...",
+      "priceDiscountRate": 69,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mdyojtby720x29",
+      "offerLink": "https://s.shopee.com.br/3g6PPXWNMf",
+      "ratingStar": 4.8,
+      "sales": 894,
+      "price": 185.99,
+      "nicho": "Casa",
+      "timestamp": 1798574709
     }
   ]
 }
