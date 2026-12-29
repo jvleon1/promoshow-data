@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-29",
-  "atualizado": 1798553169,
+  "atualizado": 1798563915,
   "destaques": [
     {
       "productNameClean": "Casa Casinha Plastica De Cachorro Cães N6 Desmontável",
@@ -23,6 +23,17 @@
       "price": 389.8,
       "nicho": "Ferramentas",
       "timestamp": 1798553169
+    },
+    {
+      "productNameClean": "Churrasqueira Eletrica Para Bancada com pe Grill Sem fumaça...",
+      "priceDiscountRate": 71,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l9-mtgubmwhj8qq2d",
+      "offerLink": "https://s.shopee.com.br/5AvD6wFzvf",
+      "ratingStar": 4.8,
+      "sales": 2544,
+      "price": 89.88,
+      "nicho": "Cozinha",
+      "timestamp": 1798563915
     }
   ]
 }
