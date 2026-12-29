@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-28",
-  "atualizado": 1798495479,
+  "atualizado": 1798509875,
   "destaques": [
     {
       "productNameClean": "Roupa Papai Noel Cachorro Macho Natal Pet com Cinto...",
@@ -56,6 +56,17 @@
       "price": 109.99,
       "nicho": "Beleza_e_Estilo",
       "timestamp": 1798495479
+    },
+    {
+      "productNameClean": "Bettdow Teclado Mágico para ipad A16 2025 Pro 11 Air...",
+      "priceDiscountRate": 66,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lc-mrs4kxqf6txg23",
+      "offerLink": "https://s.shopee.com.br/2qXHFttJPK",
+      "ratingStar": 4.9,
+      "sales": 185,
+      "price": 379,
+      "nicho": "Tech_e_Gadgets",
+      "timestamp": 1798509875
     }
   ]
 }
