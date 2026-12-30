@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-30",
-  "atualizado": 1798628673,
+  "atualizado": 1798639566,
   "destaques": [
     {
       "productNameClean": "Alimentador Automático Peixes Aquário Newpet Bateria Ou Lítio Recarregável Dosador...",
@@ -12,6 +12,17 @@
       "price": 129,
       "nicho": "Pets",
       "timestamp": 1798628673
+    },
+    {
+      "productNameClean": "SOARFLY Lavadora de Alta Pressão Profissional Portátil 5800W 12L/min",
+      "priceDiscountRate": 69,
+      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-msza1hmo3if6ce",
+      "offerLink": "https://s.shopee.com.br/50boI8Htvd",
+      "ratingStar": 4.6,
+      "sales": 235,
+      "price": 389.98,
+      "nicho": "Ferramentas",
+      "timestamp": 1798639566
     }
   ]
 }
