@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-30",
-  "atualizado": 1798668269,
+  "atualizado": 1798682674,
   "destaques": [
     {
       "productNameClean": "Alimentador Automático Peixes Aquário Newpet Bateria Ou Lítio Recarregável Dosador...",
@@ -56,6 +56,17 @@
       "price": 32.9,
       "nicho": "Beleza_e_Estilo",
       "timestamp": 1798668269
+    },
+    {
+      "productNameClean": "Tablet Pro12 5G Gamer Android15 11.6 Polegadas Tela Grande 12GB...",
+      "priceDiscountRate": 83,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820mh-msuvi5ppsqvb99",
+      "offerLink": "https://s.shopee.com.br/3LTb30mWm8",
+      "ratingStar": 4.8,
+      "sales": 390,
+      "price": 839.99,
+      "nicho": "Tech_e_Gadgets",
+      "timestamp": 1798682674
     }
   ]
 }
