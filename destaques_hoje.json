@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-31",
-  "atualizado": 1798736703,
+  "atualizado": 1798747485,
   "destaques": [
     {
       "productNameClean": "Kit 20 Unidades Bebedouros Automáticos Aves Galinhas Codornas",
@@ -34,6 +34,17 @@
       "price": 559,
       "nicho": "Cozinha",
       "timestamp": 1798736703
+    },
+    {
+      "productNameClean": "MESAS PORTÁTIL DOBRÁVEL CAMPING OU JARDIM VIRA MELTA COM ALÇA...",
+      "priceDiscountRate": 61,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lz-mm9nofg52d536b",
+      "offerLink": "https://s.shopee.com.br/qmHFy240o",
+      "ratingStar": 4.9,
+      "sales": 2259,
+      "price": 234,
+      "nicho": "Casa",
+      "timestamp": 1798747485
     }
   ]
 }
