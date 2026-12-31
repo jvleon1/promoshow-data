@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-31",
-  "atualizado": 1798747485,
+  "atualizado": 1798754672,
   "destaques": [
     {
       "productNameClean": "Kit 20 Unidades Bebedouros Automáticos Aves Galinhas Codornas",
@@ -45,6 +45,17 @@
       "price": 234,
       "nicho": "Casa",
       "timestamp": 1798747485
+    },
+    {
+      "productNameClean": "CRONOGRAMA CAPILAR 5 EM 1 TEIA PASSO ÚNICO - H.N.R.R.P...",
+      "priceDiscountRate": 50,
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825ak-mr1yspqi0ow563",
+      "offerLink": "https://s.shopee.com.br/8poZ0GZmKN",
+      "ratingStar": 4.9,
+      "sales": 9027,
+      "price": 39.9,
+      "nicho": "Beleza_e_Estilo",
+      "timestamp": 1798754672
     }
   ]
 }
