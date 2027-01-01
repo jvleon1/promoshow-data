@@ -1,6 +1,6 @@
 {
   "dia": "2027-01-01",
-  "atualizado": 1798801476,
+  "atualizado": 1798812357,
   "destaques": [
     {
       "productNameClean": "Cama Pet Suspensa Grande Antiumidade, Aço Estável, Anti-Mordida, Respirável, Lavável...",
@@ -12,6 +12,17 @@
       "price": 99.79,
       "nicho": "Pets",
       "timestamp": 1798801476
+    },
+    {
+      "productNameClean": "ROMANTIC CROWN Mochila Termico Impermeável 28L/23L Isola 16h Cooler Portátil,Resistente...",
+      "priceDiscountRate": 88,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ly-mswgis24z2mf1c",
+      "offerLink": "https://s.shopee.com.br/9ph7FPgE1i",
+      "ratingStar": 5,
+      "sales": 910,
+      "price": 79.99,
+      "nicho": "Ferramentas",
+      "timestamp": 1798812357
     }
   ]
 }
