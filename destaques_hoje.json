@@ -1,6 +1,6 @@
 {
   "dia": "2027-01-01",
-  "atualizado": 1798833883,
+  "atualizado": 1798841070,
   "destaques": [
     {
       "productNameClean": "Cama Pet Suspensa Grande Antiumidade, Aço Estável, Anti-Mordida, Respirável, Lavável...",
@@ -45,6 +45,17 @@
       "price": 959.9,
       "nicho": "Casa",
       "timestamp": 1798833883
+    },
+    {
+      "productNameClean": "Depilador Feminino Elétrico 5 em 1 Corpo Rosto Aparador Pelos...",
+      "priceDiscountRate": 88,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l8-mtdp1wgjdfr48d",
+      "offerLink": "https://s.shopee.com.br/2Lb6jaaNlD",
+      "ratingStar": 4.9,
+      "sales": 1588,
+      "price": 59.99,
+      "nicho": "Beleza_e_Estilo",
+      "timestamp": 1798841070
     }
   ]
 }
