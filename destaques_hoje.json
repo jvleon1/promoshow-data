@@ -1,6 +1,6 @@
 {
   "dia": "2027-01-01",
-  "atualizado": 1798812357,
+  "atualizado": 1798823101,
   "destaques": [
     {
       "productNameClean": "Cama Pet Suspensa Grande Antiumidade, Aço Estável, Anti-Mordida, Respirável, Lavável...",
@@ -23,6 +23,17 @@
       "price": 79.99,
       "nicho": "Ferramentas",
       "timestamp": 1798812357
+    },
+    {
+      "productNameClean": "Micro-ondas Mondial Mo-01-21-e 1200w 21 Litros",
+      "priceDiscountRate": 56,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9zqs2hxtuki59",
+      "offerLink": "https://s.shopee.com.br/3BADRP62if",
+      "ratingStar": 4.9,
+      "sales": 107,
+      "price": 563.99,
+      "nicho": "Cozinha",
+      "timestamp": 1798823101
     }
   ]
 }
