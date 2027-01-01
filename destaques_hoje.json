@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-31",
-  "atualizado": 1798754672,
+  "atualizado": 1798769072,
   "destaques": [
     {
       "productNameClean": "Kit 20 Unidades Bebedouros Automáticos Aves Galinhas Codornas",
@@ -56,6 +56,17 @@
       "price": 39.9,
       "nicho": "Beleza_e_Estilo",
       "timestamp": 1798754672
+    },
+    {
+      "productNameClean": "Celular Smartphone Xiaomi Poco C71 128GB / 64GB Dual Sim...",
+      "priceDiscountRate": 53,
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m0-mmqs1m8ud79de8",
+      "offerLink": "https://s.shopee.com.br/3LTcdUSGdk",
+      "ratingStar": 4.9,
+      "sales": 465,
+      "price": 939.9,
+      "nicho": "Tech_e_Gadgets",
+      "timestamp": 1798769072
     }
   ]
 }
